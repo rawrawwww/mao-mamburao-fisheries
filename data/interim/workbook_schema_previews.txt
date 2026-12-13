@@ -1,0 +1,881 @@
+
+=====================================================================================
+WORKBOOK: 2023 MUNICIPAL MARINE FISHERIES  PRODUCTION MONITORING FORM.xlsx
+=====================================================================================
+
+SHEET: FEBRUARY | 186 rows x 14 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of FEBRUARY |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT |  | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 7: 1 | Evelyn Pesigan  | 7 | 7 | 2023-02-02 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 400 | Bat. Cavite
+Excel row 8: 2 | Evelyn Pesigan  | 7 | 7 | 2023-02-02 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Durado | 400 | Bat. Cavite
+Excel row 9: 3 | Mary Jane Falqueza | 7 | 7 | 2023-02-02 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Durado | 400 | Bat. Cavite
+Excel row 10: 4 | Mary Jane Falqueza | 7 | 7 | 2023-02-02 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | YF | 200 | Bat. Cavite
+Excel row 11: 5 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-02-02 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 855 |  |  | Parañaque
+Excel row 12: 6 | Mary Jane Falqueza | 7 | 7 | 2023-02-03 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | Calapan
+Excel row 13: 7 | Mary Jane Falqueza | 7 | 7 | 2023-02-03 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Durado | 200 | Calapan
+Excel row 14: 8 | D @ L Seafood | 7 | 7 | 2023-02-03 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | Parañaque
+Excel row 15: 9 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-02-03 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 871 |  |  | Parañaque
+
+SHEET: JA. BFAR | 135 rows x 14 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3: For the Month of JANUARY 2023 |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: MUNICIPALITY: Mamburao |  |  |  |  |  | PROVINCE: Occidental Mindoro |  |  |  |  |  |  | 
+Excel row 6: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOME PORT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | DATE OF SHIPMENT | SPECIES CAUGHT | BOX | PCS | VOLUME OF PRODUCTION (KGS) | MARKET DESTINATION
+Excel row 7:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 8: 1 | ANARON | 7 | 7 | / | 2 person | HOOK AND LINE | 3 days | 2023-02-01 00:00:00 | Durado | 15 |  | 600 | Bat. Cavite
+Excel row 9: 2 | John Paul Evangelista | Tayamaan | Tayamaan | / | 4 PERSON | HOOK AND LINE | 7 DAYS | 2023-02-01 00:00:00 | YFT |  | 9 | 405 | Manila
+Excel row 10: 3 | Evelyn Pesigan  | 7 | 7 | / | 2 person | HOOK AND LINE | 3 days | 2023-02-01 00:00:00 | Durado | 15 |  | 600 | Bat. Cavite
+Excel row 11: 4 | Evelyn Pesigan  | 7 | 7 | / | 2 person | HOOK AND LINE | 3 days | 2023-02-01 00:00:00 | YF | 20 |  | 800 | Bat. Cavite
+Excel row 12: 5 | Evelyn Pesigan  | 7 | 7 | / | 2 person | HOOK AND LINE | 3 days | 2023-02-01 00:00:00 | Durado | 10 |  | 400 | Bat. Cavite
+Excel row 13: 6 | John Paul Evangelista | Tayamaan | Tayamaan | / | 4 PERSON | HOOK AND LINE | 7 DAYS | 2023-05-01 00:00:00 | YFT |  | 7 | 315 | Manila
+Excel row 14: 7 | Ronald Piol  | 9 | 9 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | 2023-05-01 00:00:00 | YFT |  | 6 | 270 | Parañaque
+Excel row 15: 8 | Jerry Loyola | 7 | 7 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | 2023-06-01 00:00:00 | YFT |  | 6 | 270 | Manila
+
+SHEET: mrch bfar | 275 rows x 19 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2:  | MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  | For the Month of MARCH |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5:  | MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  |  |  |  |  | 
+Excel row 6:  | NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION |  |  |  | 
+Excel row 7:  |  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     |  |  |  |  |  
+Excel row 8:  | 1 | Sally Montemayor | 9 | 9 | 2023-02-03 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1200 | Bat. Cavite |  |  |  | 
+Excel row 9:  | 2 | Gessele Nambayan | 7 | 7 | 2023-02-03 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 1200 | Puerto |  |  |  | 
+Excel row 10:  | 3 | Avelino fulgencio Jr. | Tayamaan | Tayamaan | 2023-02-03 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 1485 |  |  | Parañaque |  |  |  | 
+Excel row 11:  | 4 | Julieta Montante | 2 | 2 | 2023-03-03 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1000 | Bat. Cavite |  |  |  | 
+Excel row 12:  | 5 | Mary Jane Falqueza | 7 | 7 | 2023-03-03 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | Calapan |  |  |  | 
+Excel row 13:  | 6 |  D @ L Seafood  | 7 | 7 | 2023-04-03 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 720 |  |  | Parañaque |  |  |  | 
+Excel row 14:  | 7 | Gessele Nambayan | 7 | 7 | 2023-04-03 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | Puerto |  |  |  | 
+Excel row 15:  | 8 | Gessele Nambayan | 7 | 7 | 2023-04-03 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | YF | 800 | Puerto |  |  |  | 
+
+SHEET: April bfar | 235 rows x 19 columns
+Excel row 1:  | MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2:  | For the Month of APRIL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  | MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  |  |  |  |  | 
+Excel row 4:  | NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION |  |  |  | 
+Excel row 5:  |  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     |  |  |  |  |  
+Excel row 6:  | 1 | D @ L Seafoods | 7 | 7 | 2023-04-01 00:00:00 | \ | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 1395 |  |  | Parañaque |  |  |  | 
+Excel row 7:  | 2 | Flory Cabrera | 2 | 2 | 2023-04-01 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 1000 | Bat. Cavite |  |  |  | 
+Excel row 8:  | 3 | Evelyn Pesigan  | 7 | 7 | 2023-04-01 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | Bat. Cavite |  |  |  | 
+Excel row 9:  | 4 | Ronald Piol | 7 | 7 | 2023-04-01 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Blue Marlin | 300 | Parañaque |  |  |  | 
+Excel row 10:  | 5 | Ronald Piol | 7 | 7 | 2023-04-01 00:00:00 | \ | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | Parañaque |  |  |  | 
+Excel row 11:  | 6 | Arthuro Talabo | 7 | 7 | 2023-04-01 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | sword Fish | 450 | Batangas |  |  |  | 
+Excel row 12:  | 7 | Arthuro Talabo | 7 | 7 | 2023-04-01 00:00:00 | \ | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | Batangas |  |  |  | 
+Excel row 13:  | 8 | Gilbert Caponpon | 7 | 7 | 2023-04-01 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 120 | Manila |  |  |  | 
+Excel row 14:  | 9 | Gilbert Caponpon | 7 | 7 | 2023-04-01 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Matang Baka | 120 | Manila |  |  |  | 
+Excel row 15:  | 10 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-04-01 00:00:00 | \ | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | Gen. Santos City |  |  |  | 
+
+SHEET: may bfar | 138 rows x 16 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3: For the Month of MAY |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  |  |  | 
+Excel row 6: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION |  | 
+Excel row 7:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     |  |  | 
+Excel row 8: 1 | Dennis Custodio | 9 | 9 | 2023-05-01 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1800 | Bat. Cavite |  | 
+Excel row 9: 2 | Mary Jane Falqueza | 7 | 7 | 2023-05-01 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 600 | Calapan City |  | 
+Excel row 10: 3 | Jesssie James Barnido | Tayamaan | Tayamaan | 2023-05-02 00:00:00 | \ | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 810 |  |  | Parañaque |  | 
+Excel row 11: 4 | Gessele Nambayan | 7 | 7 | 2023-05-02 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 1800 | Calapan City |  | 
+Excel row 12: 5 | Ronald Piol  | 7 | 7 | 2023-05-03 00:00:00 | \ | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | Batangas |  | 
+Excel row 13: 6 | Rodolfo Genanda | Tayamaan | Tayamaan | 2023-05-03 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 1600 | Bat. Cavite |  | 
+Excel row 14: 7 | Mary Jane Falqueza | 7 | 7 | 2023-05-03 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 400 | Puerto |  | 
+Excel row 15: 8 | Mark De Jesus | 7 | 7 | 2023-05-03 00:00:00 | \ | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | Bat. Cavite |  | 
+
+SHEET: june bfar | 100 rows x 15 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2:  | MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  | For the Month of JUNE |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5:  | MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  | 
+Excel row 6:  | NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 7:  |  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 8:  | 1 | Jay-ar Delos Santos | 7 | 7 | 2023-02-06 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Assorted Fish(isdang bato) | 220 | Bat. Cavite
+Excel row 9:  | 2 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-02-06 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 315 |  |  | Parañaque
+Excel row 10:  | 3 | D @ L Seafoods | 7 | 7 | 2023-03-06 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 405 |  |  | Parañaque
+Excel row 11:  | 4 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-03-06 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | Parañaque
+Excel row 12:  | 5 | Mary Jane Falqueza | 7 | 7 | 2023-05-06 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 400 | Calapan
+Excel row 13:  | 6 | Mary Jane Falqueza | 7 | 7 | 2023-05-06 00:00:00 | / | 1 DAY | HOOK AND LINE | 1 PERSON |  |  | Squid | 400 | Calapan
+Excel row 14:  | 7 | Evelyn Pesigan | 2 | 2 | 2023-05-06 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 600 | Bat. Cavite
+Excel row 15:  | 8 | D @ L Seafoods | 7 | 7 | 2023-05-06 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 720 |  |  | Parañaque
+
+SHEET: JULY BFAR | 115 rows x 15 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  | MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  | For the Month of JULY |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 6:  | MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  | 
+Excel row 7:  | NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 8:  |  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 9:  | 1 | D @ L Seafood  | 7 | 7 | 2023-01-07 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 810 |  |  | Parañaque
+Excel row 10:  | 2 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-01-07 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | Bat. Cavite
+Excel row 11:  | 3 | Ronald Piol | 7 | 7 | 2023-01-07 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 320 |  |  | Parañaque
+Excel row 12:  | 4 | Mary Jane Falqueza | 7 | 7 | 2023-01-07 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | Calapan
+Excel row 13:  | 5 | Deo Custodio | 9 | 9 | 2023-02-07 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | Bat. Cavite
+Excel row 14:  | 6 | Mary Jane Falqueza | 7 | 7 | 2023-02-07 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | Bat. Cavite
+Excel row 15:  | 7 | Ronald Piol | 7 | 7 | 2023-02-07 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 135 |  |  | Parañaque
+
+SHEET: AUGUST BFAR | 126 rows x 15 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2:  | MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  | For the Month of AUGUST |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5:  | MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  | 
+Excel row 6:  | NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 7:  |  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 8:  | 1 | Evely Pesigan | 2 | 2 | 2023-04-08 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 400 | Batangas
+Excel row 9:  | 2 | Melith Baryao | 7 | 7 | 2023-04-08 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | YF | 600 | Batangas
+Excel row 10:  | 3 | Evely Pesigan | 2 | 2 | 2023-05-08 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | YF | 800 | Batangas
+Excel row 11:  | 4 | Mary Jane Falqueza | 7 | 7 | 2023-05-08 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 200 | Calapan
+Excel row 12:  | 5 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-05-08 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 341 |  |  | Parañaque
+Excel row 13:  | 6 | Evely Pesigan | 2 | 2 | 2023-05-08 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | YF | 400 | Batangas
+Excel row 14:  | 7 | Evely Pesigan | 2 | 2 | 2023-06-08 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 400 | Batangas
+Excel row 15:  | 8 | Julieta Montante | 2 | 2 | 2023-06-08 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 600 | Batangas
+
+SHEET: nov. bfar | 42 rows x 15 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2:  | MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  | For the Month of NOVEMBER |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5:  | MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  | 
+Excel row 6:  | NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 7:  |  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 8:  | 1 | Ronald Piol  | Barangay 7 | Barangay 7 | 2023-08-11 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  | 0 | Batangas
+Excel row 9:  | 2 | Christopher Makuha  | Barangay 7 | Barangay 7 | 2023-08-11 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 1200 | Bat.Cavite
+Excel row 10:  | 3 | Ronald Piol  | Barangay 7 | Barangay 7 | 2023-08-11 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 225 |  |  | Batangas
+Excel row 11:  | 4 | D&L SEAFOODS | Barangay 7 | Barangay 7 | 2023-09-11 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 540 |  |  | Parañaque
+Excel row 12:  | 5 | Deo Custudio | Barangay 9 | Barangay 9 | 2023-09-11 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1200 | Bat.Cavite
+Excel row 13:  | 6 | Ronald Piol  | Barangay 7 | Barangay 7 | 2023-09-11 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 180 |  |  | Bat.Cavite
+Excel row 14:  | 7 | Marry Jane Falqueza | 7 | 7 | 2023-09-11 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1200 | Puerto
+Excel row 15:  | 8 | Ronald Piol  | Barangay 7 | Barangay 7 | 2023-09-11 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 45 |  |  | Batangas
+
+SHEET: bfar dec | 99 rows x 15 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2:  | MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  | For the Month of DECEMBER |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5:  | MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  | 
+Excel row 6:  | NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 7:  |  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 8:  | 1 | Jing Jing Datinginoo | Brgy. 7 | Brgy. 7 | 2023-01-12 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 400 | Bat. Cavite
+Excel row 9:  | 2 | Jing Jing Datinginoo |  |  |  | / | 2 person | HOOK AND LINE | 3 days |  |  | YF | 400 | Bat. Cavite
+Excel row 10:  | 3 | Michael Casamero | Brgy. 9 | Brgy. 9 | 2023-01-12 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 400 | Bat. Cavite
+Excel row 11:  | 4 | D&L SEAFOODS | Brgy. 7 | Brgy. 7 | 2023-01-12 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | Parañaque
+Excel row 12:  | 5 | Evelyn Pesigan | Brgy. 7 | Brgy. 7 | 2023-02-12 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 400 | Bat. Cavite
+Excel row 13:  | 6 | Randy Cascalla | Brgy. 9 | Brgy. 9 | 2023-03-12 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1000 | Bat. Cavite
+Excel row 14:  | 7 | Arsenia Bico | Brgy. 7 | Brgy. 7 | 2023-03-12 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | Bat. Cavite
+Excel row 15:  | 8 | D&L SEAFOODS | Brgy. 7 | Brgy. 7 | 2023-03-12 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 270 |  |  | Parañaque
+
+SHEET: SEPT. BFAR | 114 rows x 15 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  | MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  | For the Month of SEPTEMBER |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 6:  | MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  | 
+Excel row 7:  | NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 8:  |  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 9:  | 1 | D and L Seafoods  | 7 | 7 | 2023-05-09 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 630 |  |  | Parañaque
+Excel row 10:  | 2 | Mabeth Mago | 2 | 2 | 2023-05-09 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 400 | Bat. Cavite
+Excel row 11:  | 3 | Evelyn Pesigan | 2 | 2 | 2023-05-09 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 400 | Bat. Cavite
+Excel row 12:  | 4 | D and L Seafoods  | 7 | 7 | 2023-05-09 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 675 |  |  | Parañaque
+Excel row 13:  | 5 | Mary jane Falqueza | 7 | 7 | 2023-05-09 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 400 | Puerto Galera
+Excel row 14:  | 6 | Jay-ar Delos Santos | 6 | 6 | 2023-06-09 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack  | 400 | Batangas
+Excel row 15:  | 7 | Paolo Bico | 7 | 7 | 2023-06-09 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1200 | Bat. Cavite
+
+SHEET: OCT. BFAR | 104 rows x 14 columns
+Excel row 1:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3: For the Month of OCTOBER |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: MUNICIPALITY: Mamburao |  |  |  |  |  |  |  |  |  |  | PROVINCE: Occidental Mindoro |  | 
+Excel row 6: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | DATE OF SHIPMENT | MOTORIZED | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 7:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 8: 1 | Mary Jane Falqueza | 7 | 7 | 2023-01-10 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | YF | 400 | Calapan
+Excel row 9: 2 | Joward Mangao | 7 | 7 | 2023-02-10 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 200 | BANSUD ORR. MDO
+Excel row 10: 3 | Mary Jane Falqueza | 7 | 7 | 2023-02-10 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1000 | Calapan
+Excel row 11: 4 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-03-10 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 950 |  |  | Cubao
+Excel row 12: 5 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-03-10 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | Cubao
+Excel row 13: 6 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | 2023-03-10 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 270 |  |  | Parañaque
+Excel row 14: 7 | D @ L Seafood | 7 | 7 | 2023-03-10 00:00:00 | / | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 360 |  |  | Parañaque
+Excel row 15: 8 | Evelyn Pesigan | 2 | 2 | 2023-03-10 00:00:00 | / | 2 person | HOOK AND LINE | 3 days |  |  | YF | 800 | Bat. Cavite
+
+=====================================================================================
+WORKBOOK: 2023-2025 TUNA PRODUCTION.xlsx
+=====================================================================================
+
+SHEET: TUNA PRODUCTION | 8 rows x 3 columns
+Excel row 1: TUNA PRODUCTION |  | 
+Excel row 2:  |  | 
+Excel row 3: YEAR | YELLOWFIN TUNA | SKIP JACK
+Excel row 4: 2022 |  | 
+Excel row 5: 2023 | 394568 | 109700
+Excel row 6: 2024 | 354975 | 345270
+Excel row 7: 2025 | 366935 | 626225
+Excel row 8: TOTAL |  | 
+
+SHEET: Sheet2 | 0 rows x 0 columns
+
+=====================================================================================
+WORKBOOK: 2024 MUNICIPAL MARINE FISHERIES  PRODUCTION MONITORING FORM(AutoRecovered).xlsx
+=====================================================================================
+
+SHEET: december 2023 | 79 rows x 14 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of December 2023 |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 7: 1 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2023-12-18 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 90 |  |  | Batangas City
+Excel row 8: 2 | Joward Mangao | Brgy. 7 | Brgy. 7 | / | 2023-12-18 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 240 | Bansud, Oriental Mdo.
+Excel row 9: 3 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2023-12-18 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 360 |  |  | Parañaque
+Excel row 10: 4 | Lee Manas | Brgy. 7 | Brgy. 7 | / | 2023-12-18 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1200 | Batangas/Cavite
+Excel row 11: 5 | Jessie James Barnido | Tayamaan | Tayamaan | / | 2023-12-18 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 413 |  |  | Parañaque
+Excel row 12: 6 | Geselle Nambayan | Wawa | Wawa | / | 2023-12-18 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 200 | Calapan, Oriental Mdo.
+Excel row 13: 7 | Jessie James Barnido | Tayamaan | Tayamaan | / | 2023-12-18 00:00:00 | 2 person | HOOK AND LINE | 3 days  |  |  | Blue Marlin | 378 | Cavite
+Excel row 14: 8 | Arsenia Bico | Brgy. 7 | Brgy. 7 | / | 2023-12-18 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | YF | 800 | Batangas/Cavite
+Excel row 15: 9 | Marry Jane Falqueza | Wawa | Wawa | / | 2023-12-18 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 700 | Calapan, Oriental Mdo.
+
+SHEET: january 2024 | 221 rows x 14 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of January 2024 |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 7: 1 | Polo Canta | Brgy. 7 | Brgy. 7 | / | 2024-01-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | Batangas/Cavite
+Excel row 8: 2 | Evelyn Pesigan | Brgy. 2 | Brgy. 2 | / | 2024-01-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Durado | 400 | Batangas/Cavite
+Excel row 9:  |  |  |  |  |  |  |  |  |  |  | YF | 400 | 
+Excel row 10: 3 | Arsenia Bico | Brgy. 7 | Brgy. 7 | / | 2024-01-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | YF | 1200 | Batangas/Cavite
+Excel row 11: 4 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-01-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Durado | 800 | Puerto/Calapan
+Excel row 12: 5 | Avelino Fugencio Jr. | Tayamaan | Tayamaan | / | 2024-01-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | YF | 800 | Batangas/Cavite
+Excel row 13: 6 | Avelino Fugencio Jr. | Tayamaan | Tayamaan | / | 2024-01-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | Batangas/Cavite
+Excel row 14: 7 | Ricardo Rosales | Brgy. 7 | Brgy. 7 | / | 2024-01-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 400 | Batangas/Cavite
+Excel row 15: 8 | Christoper Macuha | Brgy. 7 | Brgy. 7 | / | 2024-01-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | YF | 1200 | Batangas/Cavite
+
+SHEET: February 2024 | 179 rows x 14 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of February 2024 |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 7: 1 | Recardo Rosales | Brgy. 7 | Brgy. 7 | / | 2024-02-02 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 900 |  |  | Taguig
+Excel row 8: 2 | Arsenia Bico | Brgy. 7 | Brgy. 7 | / | 2024-02-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | YF | 400 | Batangas-Cavite
+Excel row 9: 3 | Gessele Nambayan | Wawa | Wawa | / | 2024-02-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1200 | Puerto
+Excel row 10: 4 | Arsenia Bico | Brgy. 7 | Brgy. 7 | / | 2024-02-02 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | YF | 400 | 400
+Excel row 11: 5 | Limuel Alcaraz | Brgy. 7 | Brgy. 7 | / | 2024-02-02 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 675 |  |  | Taguig
+Excel row 12: 6 | Gessele Nambayan | Wawa | Wawa | / | 2024-02-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | Puerto
+Excel row 13: 7 | Evelyn Pesigan | Brgy. 7 | Brgy. 7 | / | 2024-02-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 400 | Batangas-Cavite
+Excel row 14: 8 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-02-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1200 | Puerto
+Excel row 15: 9 | Limuel Alcaraz | Brgy. 7 | Brgy. 7 | / | 2024-02-03 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 600 |  |  | Taguig
+
+SHEET: March 2024 | 213 rows x 14 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of January 2024 |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 7: 1 | Noli Corona | Wawa | Wawa | / | 2024-01-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 320 | Puerto
+Excel row 8: 2 | Rodulfo Gerarda | Tayamaan | Tayamaan | / | 2024-01-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | Batangas-Cavite
+Excel row 9: 3 | Gesselle Nambayan | Wawa | Wawa | / | 2024-01-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 400 | Puerto
+Excel row 10: 4 | Julieta Muntante | Brgy. 2 | Brgy. 2 | / | 2024-01-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Squid | 1400 | Batangas-Cavite
+Excel row 11: 5 | Recardo Enriquez | Brgy. 9 | Brgy. 9 | / | 2024-01-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 1000 | Batangas-Cavite
+Excel row 12: 6 | Wally  Romero | Brgy. 9 | Brgy. 9 | / | 2024-01-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 1200 | Batangas-Cavite
+Excel row 13: 7 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-01-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Squid | 1200 | Puerto/Calapan
+Excel row 14: 8 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2024-01-03 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 270 |  |  | Batangas
+Excel row 15: 9 | Lilybeth Alastre | Tayamaan | Tayamaan | / | 2024-02-03 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | Batangas-Cavite
+
+SHEET: APRIL 2024 | 272 rows x 18 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of April 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION |  |  |  | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     |  |  |  |  | 
+Excel row 7: 1 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-01-04 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 750 | Puerto | 46210 |  |  | 
+Excel row 8: 2 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-01-04 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 3000 | Calapan |  |  |  | 
+Excel row 9: 3 | Christopher Macuha | Brgy. 7 | Brgy. 7 | / | 2024-02-04 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 1000 | Batangas-Cavite | 39890 |  |  | 
+Excel row 10: 4 | Jay-ar delo Santos | Sablayan | Sablayan | / | 2024-02-04 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 200 | Batangas |  |  |  | 
+Excel row 11: 5 | Canto Dating Ginoo | Brgy. 7 | Brgy. 7 | / | 2024-02-04 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 1200 | Batangas-Cavite |  |  |  | 
+Excel row 12: 6 | Gessele Nambayan | Wawa | Wawa | / | 2024-02-04 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 3000 | Puerto |  |  |  | 
+Excel row 13: 7 | Mabeth Mago | Brgy. 2 | Brgy. 2 | / | 2024-02-04 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 1200 | Batangas-Cavite | 30400 |  |  | 
+Excel row 14: 8 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2024-02-04 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 315 |  |  | Batangas |  |  |  | 
+Excel row 15: 9 | Limuel Alcaraz | Brgy. 7 | Brgy. 7 | / | 2024-02-04 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 900 |  |  | Parañaque |  |  |  | 
+
+SHEET: May 2024 | 268 rows x 14 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of May 2024 |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | 
+Excel row 7: 1 | Jessie James Barnido | Tayamaan | Tayamaan | / | 2024-01-05 00:00:00 | 4  person | HOOK AND LINE | 7 days | YFT | 1125 |  |  | Parañaque
+Excel row 8: 2 | Jay ar Delos Santos | Sablayan  | Sablayan | / | 2024-01-05 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 200 | Sablayan
+Excel row 9: 3 | Erick Tamboong | Brgy. 2 | Brgy. 2 | / | 2024-01-05 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1600 | Batangas-Cavite
+Excel row 10: 4 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-01-05 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 800 | Calapan
+Excel row 11: 5 | Mabrth Mago | Brgy. 2 | Brgy. 2 | / | 2024-01-05 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 600 | Batangas-Cavite
+Excel row 12: 6 | Joward Manggao |  |  | / | 2024-01-05 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 320 | Sablayan
+Excel row 13: 7 | Dhora Agito | Brgy. 2 | Brgy. 2 | / | 2024-01-05 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 800 | Lucena
+Excel row 14: 8 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2024-02-05 00:00:00 | 4  person | HOOK AND LINE | 7 days | YFT | 225 |  |  | Batangas
+Excel row 15: 9 | Joward Manggao |  |  | / | 2024-02-05 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Bonito | 400 | Sablayan
+
+SHEET: June 2024 | 186 rows x 14 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of June 2024 |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) |  | 
+Excel row 7: 1 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-01-06 00:00:00 | 2 person | HOOK AND LINE |  3 days |  |  | Bonito |  | Calapan
+Excel row 8: 2 | Limuel Alcaraz | Brgy. 7 | Brgy. 7 | / | 2024-02-06 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 1235 |  |  | Parañaque
+Excel row 9: 3 | Noli Corona | Wawa | Wawa | / | 2024-02-06 00:00:00 | 2 person | HOOK AND LINE |  3 days |  |  | Bonito |  | Puerto
+Excel row 10: 4 | Jingjing Maningat | Brgy. 7 | Brgy. 7 | / | 2024-02-06 00:00:00 | 2 person | HOOK AND LINE |  3 days |  |  | Bonito |  | Batangas-Cavite
+Excel row 11: 5 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-02-06 00:00:00 | 2 person | HOOK AND LINE |  3 days |  |  | Bonito |  | Puerto
+Excel row 12: 6 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2024-02-06 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 1223 |  |  | Batangas
+Excel row 13: 7 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2024-02-06 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 900 |  |  | Batangas
+Excel row 14: 8 | Arsenia Bico | Brgy. 7 | Brgy. 7 | / | 2024-02-06 00:00:00 | 2 person | HOOK AND LINE |  3 days |  |  | Bonito |  | Batangas-Cavite
+Excel row 15: 9 | Bernardo Leonardo | Brgy. 9 | Brgy. 9 | / | 2024-03-06 00:00:00 | 2 person | HOOK AND LINE |  3 days |  |  | Skip Jack |  | Batangas-Cavite
+
+SHEET: AUGUST 2024 | 201 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of August 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | Evelyn Pesigan | Brgy. 7 | Brgy. 7 | / | 2024-01-08 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | YF | 1200 | 450 | Batangas-Cavite | 59750
+Excel row 8: 2 | Dhora Agito | Brgy. 2 | Brgy. 2 | / | 2024-01-08 00:00:00 |  | HOOK AND LINE |  |  |  |  |  |  |  | 8600
+Excel row 9: 3 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2024-01-08 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 400 |  |  | 225 |  | 
+Excel row 10: 4 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-01-08 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | YF | 800 | 300 | Puerto | 11320
+Excel row 11: 5 | Christopher Macuha | Brgy. 7 | Brgy. 7 | / | 2024-02-08 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 400 | 150 | Batangas-Cavite | 
+Excel row 12: 6 | Bico Arsenia | Brgy. 7 | Brgy. 7 | / | 2024-02-08 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | 300 | Batangas-Cavite | 
+Excel row 13: 7 | Danny Piol | Brgy. 7 | Brgy. 7 | / | 2024-02-08 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 720 |  |  | 400 | Parañaque | 
+Excel row 14: 8 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2024-02-08 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 765 |  |  | 425 | Batangas | 
+Excel row 15: 9 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 2024-02-08 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 855 |  |  | 475 | Parañaque | 
+
+SHEET: SEPTEMBER 2024 | 149 rows x 15 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of September 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED | 
+Excel row 7: 1 | Randy Montemayor | Brgy. 9 | Brgy. 9 | / | 2024-01-09 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 2000 | 750 | Batangas-Cavite
+Excel row 8: 2 | Noel Montemayor | Brgy. 9 | Brgy. 9 | / | 2024-01-09 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 1600 | 600 | Batangas-Cavite
+Excel row 9: 3 | Sally Montemayor | Brgy. 9 | Brgy. 9 | / | 2024-01-09 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | 300 | Batangas-Cavite
+Excel row 10: 4 | D & L Seafoods | Brgy. 7 | Brgy. 7 | / | 2024-02-09 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 765 |  |  | 425 | Parañaque
+Excel row 11: 5 | Christopher Macuha | Brgy. 7 | Brgy. 7 | / | 2024-02-09 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 1000 | 375 | Batangas-Cavite
+Excel row 12: 6 | A & E Fish Trading | Brgy. 7 | Brgy. 7 | / | 2024-03-09 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 945 |  |  | 525 | Batangas-Cavite
+Excel row 13: 7 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-03-09 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 120 | 45 | Calapan
+Excel row 14: 8 | Janeth Custodio | Brgy. 9 | Brgy. 9 | / | 2024-03-09 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | 300 | Batangas-Cavite
+Excel row 15: 9 | Avelino Fulgencio Jr.  | Tayamaan | Tayamaan | / | 2024-03-09 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | 300 | Batangas-Cavite
+
+SHEET: OCTOBER 2024 | 164 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of October 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | Aldrin Bangsal | Brgy. 2 | Brgy. 2 | / | 9/30/2024 | 2 person | HOOK AND LINE | 3 days |  |  | Bagoong | 1000 | 250 | Linggayen, Pangasinan | 10400
+Excel row 8: 2 | D & L Seafoods | Brgy. 7 | Brgy. 7 | / | 9/30/2024 | 4 person | HOOK AND LINE | 7 days | YFT | 720 |  |  | 400 | Parañaque | 33762
+Excel row 9: 3 | Ronald Piol | Brgy. 7 | Brgy. 7 | / | 9/30/2024 | 4 person | HOOK AND LINE | 7 days | YFT | 360 |  |  | 200 | Parañaque | 
+Excel row 10: 4 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | / | 9/30/2024 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 1200 | 450 | Batangas-Cavite | 10250
+Excel row 11: 5 | Enriquez Custodio Fish Trading | Brgy. 9 | Brgy. 9 | / | 9/30/2024 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | 300 | Batangas-Cavite | 33640
+Excel row 12:  |  |  |  |  |  |  |  |  |  |  | Round Scad | 800 | 300 |  | 
+Excel row 13: 6 | Avelino Fulgencio Jr. | Tayamaan | Tayamaan | / | 9/30/2024 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | 300 | Batangas-Cavite | 
+Excel row 14:  |  |  |  |  |  |  |  |  |  |  | YF | 400 | 150 |  | 
+Excel row 15: 7 | Christopher Macuha | Brgy. 7 | Brgy. 7 | / | 9/30/2024 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 800 | 300 | Batangas-Cavite | 
+
+SHEET: NOVEMBER 2024 | 156 rows x 15 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of November 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED | 
+Excel row 7: 1 | Donjie Villarosa | Paluan | Paluan | / | 2024-01-11 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 400 | 150 | Batangas-Cavite
+Excel row 8: 2 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-03-11 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skipjack | 320 | 120 | Calapan
+Excel row 9: 3 | Evelyn Pesigan | Brgy. 7 | Brgy. 7 | / | 2024-03-11 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | YF | 600 | 225 | Batangas-Cavite
+Excel row 10: 4 | A & E Fish Trading | Brgy. 7 | Brgy. 7 | / | 2024-03-11 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 225 |  |  | 125 | Batangas
+Excel row 11: 5 | Carmen Silang | Igsuso | Igsuso | / | 2024-03-11 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Skipjack | 1200 | 450 | Batangas-Cavite
+Excel row 12: 6 | Christopher Macuha | Brgy. 7 | Brgy. 7 | / | 2024-03-11 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 1000 | 375 | Batangas-Cavite
+Excel row 13: 7 | D & L Seafoods | Brgy. 7 | Brgy. 7 | / | 2024-04-11 00:00:00 | 4 person | HOOK AND LINE | 7 days | YFT | 1170 |  |  | 650 | Parañaque
+Excel row 14: 8 | Marry Jane Falqueza | Wawa | Wawa | / | 2024-04-11 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Dorado | 1400 | 525 | Calapan
+Excel row 15: 9 | Josephine Paglicawan | Brgy. 7 | Brgy. 7 | / | 2024-04-11 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Dorado | 400 | 150 | Batangas-Cavite
+
+SHEET: december | 74 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of December 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | Arlene Canta | Brgy. 9 | Brgy. 9 | / | 11/30/2024 | 2 person | HOOK AND LINE | 3 days |  |  | Skip Jack | 1200 | 450 | Batangas-Cavite | 7600
+Excel row 8: 2 | Henry Hermosa | Brgy. 9 | Brgy. 9 | / | 11/30/2024 | 2 person | HOOK AND LINE | 3 days |  |  | Dorado | 200 | 75 | Roxas, Oriental | 
+Excel row 9:  |  |  |  |  |  |  |  |  |  |  | Round Scad | 700 | 75 |  | 
+Excel row 10:  | D & L Seafoods | Brgy. 7 | Brgy. 7 | / | 11/30/2024 | 4 person | HOOK AND LINE | 7 days | YFT | 585 |  |  | 325 | Parañaque | 8125
+Excel row 11:  | Leonardo Bernardo | Brgy. 9 | Brgy. 9 | / | 11/30/2024 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | 300 | Batangas-Cavite | 
+Excel row 12:  | D & L Seafoods | Brgy. 7 | Brgy. 7 | / | 11/30/2024 | 4 person | HOOK AND LINE | 7 days | YFT | 270 |  |  | 150 | Parañaque | 
+Excel row 13:  | A & E Fish Trading | Brgy. 7 | Brgy. 7 | / | 11/30/2024 | 4 person | HOOK AND LINE | 7 days | YFT | 225 |  |  | 125 | Batangas-Cavite | 
+Excel row 14:  | Lemuel Alcaraz | Brgy. 7 | Brgy. 7 | / | 11/30/2024 | 4 person | HOOK AND LINE | 7 days | YFT | 400 |  |  | 225 | Parañaque | 
+Excel row 15:  | Janeth Custodio | Brgy. 9 | Brgy. 9 | / | 2024-01-12 00:00:00 | 2 person | HOOK AND LINE | 3 days |  |  | Round Scad | 800 | 300 | Batangas-Cavite | 
+
+=====================================================================================
+WORKBOOK: 2025 MUNICIPAL FISHERIES.xlsx
+=====================================================================================
+
+SHEET: Sheet1 | 1 rows x 1 columns
+Excel row 1: CONSOLIDATED
+
+SHEET: JANUARY 2025 | 218 rows x 15 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of January 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED | 
+Excel row 7: 1 | NOLI CORONA | WAWA | WAWA | / | 2024-09-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 160 | 60 | PUERTO
+Excel row 8: 2 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2024-09-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 180 |  |  | 100 | TAGUIG
+Excel row 9: 3 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 2024-10-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 540 |  |  | 300 | BATANGAS
+Excel row 10: 4 | JAY-AR DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2024-10-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 320 | 120 | ROXAS, ORIENTAL
+Excel row 11: 5 | RONALD PIOL | BRGY. 7 | BRGY. 7 | / | 2024-10-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | PARAŇAQUE
+Excel row 12: 6 | JESSIE  JAMES BARNIDO | TAYAMAAN | TAYAMAAN | / | 2024-10-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 225 |  |  | 125 | PARAŇAQUE
+Excel row 13: 7 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2024-10-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | PARAŇAQUE
+Excel row 14: 8 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2024-10-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | YF | 400 | 150 | BATANGAS-CAVITE
+Excel row 15: 9 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2024-10-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 800 | 300 | BATANGAS-CAVITE
+
+SHEET: JANUARY 2025 (2) | 218 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of January 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | NOLI CORONA | WAWA | WAWA | / | 2024-09-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 160 | 60 | PUERTO | 11720
+Excel row 8: 2 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2024-09-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 180 |  |  | 100 | TAGUIG | 59255
+Excel row 9: 3 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 2024-10-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 540 |  |  | 300 | BATANGAS | 
+Excel row 10: 4 | JAY-AR DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2024-10-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 320 | 120 | ROXAS, ORIENTAL | 24205
+Excel row 11: 5 | RONALD PIOL | BRGY. 7 | BRGY. 7 | / | 2024-10-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | PARAŇAQUE | 
+Excel row 12: 6 | JESSIE  JAMES BARNIDO | TAYAMAAN | TAYAMAAN | / | 2024-10-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 225 |  |  | 125 | PARAŇAQUE | 19935
+Excel row 13: 7 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2024-10-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | PARAŇAQUE | 
+Excel row 14: 8 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2024-10-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | YF | 400 | 150 | BATANGAS-CAVITE | 
+Excel row 15: 9 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2024-10-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 800 | 300 | BATANGAS-CAVITE | 
+
+SHEET: FEBRUARY 2025 | 193 rows x 15 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of February 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED | 
+Excel row 7: 1 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 1/26/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 720 |  |  | 400 | PARAŇAQUE
+Excel row 8: 2 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 1/27/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 720 |  |  | 400 | PARAŇAQUE
+Excel row 9: 3 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 1/27/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 495 |  |  | 275 | BATANGAS
+Excel row 10: 4 | MARY JANE FALQUEZA | WAWA | WAWA | / | 1/27/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 300 | CALAPAN
+Excel row 11:  |  |  |  |  |  |  |  |  |  |  | DORADO | 400 | 150 | 
+Excel row 12: 5 | RANDY CASCALLA | BRGY. 9 | BRGY. 9 | / | 1/27/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 450 | BATANGAS-CAVITE
+Excel row 13: 6 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 1/27/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | TAGUIG
+Excel row 14: 7 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 1/27/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 450 | BATANGAS-CAVITE
+Excel row 15: 8 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 1/28/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 540 |  |  | 300 | BATANGAS
+
+SHEET: FEBRUARY 2025 (2) | 193 rows x 15 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of February 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED | 
+Excel row 7: 1 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 1/26/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 720 |  |  | 400 | PARAŇAQUE
+Excel row 8: 2 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 1/27/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 720 |  |  | 400 | PARAŇAQUE
+Excel row 9: 3 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 1/27/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 495 |  |  | 275 | BATANGAS
+Excel row 10: 4 | MARY JANE FALQUEZA | WAWA | WAWA | / | 1/27/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 300 | CALAPAN
+Excel row 11:  |  |  |  |  |  |  |  |  |  |  | DORADO | 400 | 150 | 
+Excel row 12: 6 | RANDY CASCALLA | BRGY. 9 | BRGY. 9 | / | 1/27/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 450 | BATANGAS-CAVITE
+Excel row 13: 7 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 1/27/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | TAGUIG
+Excel row 14: 8 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 1/27/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 450 | BATANGAS-CAVITE
+Excel row 15: 9 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 1/28/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 540 |  |  | 300 | BATANGAS
+
+SHEET: MARCH 2025 | 137 rows x 15 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of March 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED | 
+Excel row 7: 1 | MARRY JANE FALQUEZA | WAWA | WAWA | / | 2/27/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SQUID | 1000 | 375 | CALAPAN
+Excel row 8: 2 | JESSIE JAMES BARNIDO | TAYAMAAN | TAYAMAAN | / | 2/27/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 675 |  |  | 375 | PARAŇAQUE
+Excel row 9: 3 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2/27/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 1395 |  |  | 775 | PARAŇAQUE
+Excel row 10: 4 | HENRY HERMOSA | BRGY. 9 | BRGY. 9 | / | 2/27/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BONITO | 200 | 75 | ROXAS
+Excel row 11: 5 | RUEL DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2/27/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | DORADO | 280 | 105 | ROXAS
+Excel row 12: 5 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 2/28/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 900 |  |  | 500 | BATANGAS
+Excel row 13: 6 | GESSELE NAMBAYAN | WAWA | WAWA | / | 2/28/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUND SCAD | 1000 | 375 | CALAPAN
+Excel row 14: 7 | CHRISTOPHER MACUHA | BRGY. 7 | BRGY. 7 | / | 2/28/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 1000 | 375 | BATANGAS-CAVITE
+Excel row 15: 8 | MARRY JANE FALQUEZA | WAWA | WAWA | / | 2/28/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 240 | 90 | CALAPAN
+
+SHEET: MARCH 2025 (2) | 137 rows x 10 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of March 2025 |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | DATE OF SHIPMENT | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | MARRY JANE FALQUEZA | 2/27/2025 |  |  | SQUID | 1000 | 375 | CALAPAN | 13520
+Excel row 8: 2 | JESSIE JAMES BARNIDO | 2/27/2025 | YFT | 675 |  |  | 375 | PARAŇAQUE | 15669
+Excel row 9: 3 | AVELINO FULGENCIO, JR. | 2/27/2025 | YFT | 1395 |  |  | 775 | PARAŇAQUE | 
+Excel row 10: 4 | HENRY HERMOSA | 2/27/2025 |  |  | BONITO | 200 | 75 | ROXAS | 17000
+Excel row 11: 5 | RUEL DELOS SANTOS | 2/27/2025 |  |  | DORADO | 280 | 105 | ROXAS | 
+Excel row 12: 5 | A & E FISH TRADING | 2/28/2025 | YFT | 900 |  |  | 500 | BATANGAS | 28965
+Excel row 13: 6 | GESSELE NAMBAYAN | 2/28/2025 |  |  | ROUND SCAD | 1000 | 375 | CALAPAN | 
+Excel row 14: 7 | CHRISTOPHER MACUHA | 2/28/2025 |  |  | SKIPJACK | 1000 | 375 | BATANGAS-CAVITE | 
+Excel row 15: 8 | MARRY JANE FALQUEZA | 2/28/2025 |  |  | SKIPJACK | 240 | 90 | CALAPAN | 
+
+SHEET: APRIL 2025 (2) | 299 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of April 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | TOMMY MADERAZO | BRGY. 2 | BRGY. 2 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 400 | 150 | ROXAS | 
+Excel row 8: 2 | MARRY JANE FALQUEZA | WAWA | WAWA | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 1000 | 375 | CALAPAN | 
+Excel row 9: 3 | RANDY CASCALLA | BRGY. 9 | BRGY. 9 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 800 | 300 | BATANGAS-CAVITE | 6000
+Excel row 10: 4 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 600 | 225 | BATANGAS-CAVITE | 20800
+Excel row 11: 5 | LEONARDO BERNARDO | BRGY. 9 | BRGY. 9 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 1200 | 450 | BATANGAS-CAVITE | 6400
+Excel row 12: 6 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 1000 | 375 | BATANGAS-CAVITE | 
+Excel row 13: 7 | MARRY JANE FALQUEZA | WAWA | WAWA | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 640 | 240 | CALAPAN | 
+Excel row 14: 8 | GESSELE NAMBAYAN | WAWA | WAWA | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 400 | 150 | CALAPAN | 
+Excel row 15: 9 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 3/21/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | PARAŇAQUE | 
+
+SHEET: APRIL BPLO | 299 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of April 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | TOMMY MADERAZO | BRGY. 2 | BRGY. 2 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 400 | 150 | ROXAS | 
+Excel row 8: 2 | MARRY JANE FALQUEZA | WAWA | WAWA | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 1000 | 375 | CALAPAN | 
+Excel row 9: 3 | RANDY CASCALLA | BRGY. 9 | BRGY. 9 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 800 | 300 | BATANGAS-CAVITE | 6000
+Excel row 10: 4 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 600 | 225 | BATANGAS-CAVITE | 20800
+Excel row 11: 5 | LEONARDO BERNARDO | BRGY. 9 | BRGY. 9 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 1200 | 450 | BATANGAS-CAVITE | 6400
+Excel row 12: 6 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 1000 | 375 | BATANGAS-CAVITE | 
+Excel row 13: 7 | MARRY JANE FALQUEZA | WAWA | WAWA | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 640 | 240 | CALAPAN | 
+Excel row 14: 8 | GESSELE NAMBAYAN | WAWA | WAWA | / | 3/21/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 400 | 150 | CALAPAN | 
+Excel row 15: 9 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 3/21/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | PARAŇAQUE | 
+
+SHEET: MAY 2025 | 192 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of May 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | GESSELE NAMBAYAN | WAWA | WAWA | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BONITO | 800 | 300 | CALAPAN | 
+Excel row 8:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 9: 2 | MABETH MAGO | BRGY. 2 | BRGY. 2 | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BONITO | 1200 | 450 | BATANGAS-CAVITE | 
+Excel row 10: 3 | NOLI CORONA | WAWA | WAWA | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 240 | 90 | PUERTO | 
+Excel row 11: 4 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 4/29/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 900 |  |  | 500 | PARAŇAQUE | 
+Excel row 12: 5 | MARK EUGENE LEIDO | BRGY. 2 | BRGY. 2 | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BAGOONG | 1500 | 500 | PANGASINAN | 
+Excel row 13: 6 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 4/29/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 1035 |  |  | 575 | BATANGAS | 
+Excel row 14: 7 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 4/29/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 630 |  |  | 350 | PARAŇAQUE | 
+Excel row 15: 8 | ENRIQUEZ FISH TRADING | BRGY. 9 | BRGY. 9 | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 1600 | 600 | BATANGAS-CAVITE | 
+
+SHEET: MAY BPLO | 192 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of May 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | GESSELE NAMBAYAN | WAWA | WAWA | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BONITO | 800 | 300 | CALAPAN | 
+Excel row 8:  |  |  |  |  |  |  |  |  |  |  | DILIS | 600 | 225 |  | 
+Excel row 9: 2 | MABETH MAGO | BRGY. 2 | BRGY. 2 | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BONITO | 1200 | 450 | BATANGAS-CAVITE | 
+Excel row 10: 3 | NOLI CORONA | WAWA | WAWA | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 240 | 90 | PUERTO | 
+Excel row 11: 4 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 4/29/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 900 |  |  | 500 | PARAŇAQUE | 
+Excel row 12: 5 | MARK EUGENE LEIDO | BRGY. 2 | BRGY. 2 | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BAGOONG | 1500 | 500 | PANGASINAN | 
+Excel row 13: 6 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 4/29/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 1035 |  |  | 575 | BATANGAS | 
+Excel row 14: 7 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 4/29/2025 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 630 |  |  | 350 | PARAŇAQUE | 
+Excel row 15: 8 | ENRIQUEZ FISH TRADING | BRGY. 9 | BRGY. 9 | / | 4/29/2025 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 1600 | 600 | BATANGAS-CAVITE | 
+
+SHEET: june 2025 | 157 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of June 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | A &E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 350 |  |  | 200 | BATANGAS | 
+Excel row 8: 2 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUND SCAD | 800 | 300 | BATANGAS-CAVITE | 
+Excel row 9: 3 | ELIZABETH FALQUEZA | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUND SCAD | 600 | 225 | BATANGAS-CAVITE | 
+Excel row 10: 4 | MARRY JANE FALQUEZA | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BONITO | 1000 | 375 | BATANGAS-CAVITE | 
+Excel row 11: 5 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 550 |  |  | 300 | PARAŇAQUE | 
+Excel row 12: 6 | WAY MAKER | BRGY. 7 | BRGY. 7 | / | 2025-02-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUND SCAD | 1200 | 450 | BATANGAS-CAVITE | 
+Excel row 13: 7 | ENRIQUEZ CUSTODIO FISH TRADING | BRGY. 9 | BRGY. 9 | / | 2025-02-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 450 | BATANGAS-CAVITE | 
+Excel row 14: 8 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2025-03-06 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 360 |  |  | 200 | PARAŇAQUE | 
+Excel row 15: 9 | JAY AR DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-03-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 280 | 105 | BANGSUD, ORIENTAL | 
+
+SHEET: JUNE BPLO 2 | 157 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of June 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | A &E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 350 |  |  | 200 | BATANGAS | 
+Excel row 8: 2 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUND SCAD | 800 | 300 | BATANGAS-CAVITE | 
+Excel row 9: 3 | ELIZABETH FALQUEZA | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUND SCAD | 600 | 225 | BATANGAS-CAVITE | 
+Excel row 10: 4 | MARRY JANE FALQUEZA | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BONITO | 1000 | 375 | BATANGAS-CAVITE | 
+Excel row 11: 5 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 2025-01-06 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 550 |  |  | 300 | PARAŇAQUE | 
+Excel row 12: 6 | WAY MAKER | BRGY. 7 | BRGY. 7 | / | 2025-02-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUND SCAD | 1200 | 450 | BATANGAS-CAVITE | 
+Excel row 13: 7 | ENRIQUEZ CUSTODIO FISH TRADING | BRGY. 9 | BRGY. 9 | / | 2025-02-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 450 | BATANGAS-CAVITE | 
+Excel row 14: 8 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2025-03-06 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 360 |  |  | 200 | PARAŇAQUE | 
+Excel row 15: 9 | JAY AR DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-03-06 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIPJACK | 280 | 105 | BANGSUD, ORIENTAL | 
+
+SHEET: JUNE BPLO | 159 rows x 10 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of June 2025 |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | DATE OF SHIPMENT | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7:  | A &E FISH TRADING | 2025-01-06 00:00:00 | YFT | 350 |  |  | 200 | BATANGAS | 
+Excel row 8:  | EVELYN PESIGAN | 2025-01-06 00:00:00 |  |  | ROUND SCAD | 800 | 300 | BATANGAS-CAVITE | 
+Excel row 9:  | ELIZABETH FALQUEZA | 2025-01-06 00:00:00 |  |  | ROUND SCAD | 600 | 225 | BATANGAS-CAVITE | 
+Excel row 10:  | MARRY JANE FALQUEZA | 2025-01-06 00:00:00 |  |  | BONITO | 1000 | 375 | BATANGAS-CAVITE | 
+Excel row 11:  | D & L SEAFOODS | 2025-01-06 00:00:00 | YFT | 550 |  |  | 300 | PARAŇAQUE | 
+Excel row 12:  | WAY MAKER | 2025-02-06 00:00:00 |  |  | ROUND SCAD | 1200 | 450 | BATANGAS-CAVITE | 
+Excel row 13:  | ENRIQUEZ CUSTODIO FISH TRADING | 2025-02-06 00:00:00 |  |  | SKIP JACK | 1200 | 450 | BATANGAS-CAVITE | 
+Excel row 14: 1 | AVELINO FULGENCIO, JR. | 2025-03-06 00:00:00 | YFT | 360 |  |  | 200 | PARAŇAQUE | 
+Excel row 15: 2 | JAY AR DELOS SANTOS | 2025-03-06 00:00:00 |  |  | SKIPJACK | 280 | 105 | BANGSUD, ORIENTAL | 
+
+SHEET: JULY 2025 | 118 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of July 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED |  | 
+Excel row 7: 1 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2025-01-07 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | TAGUIG | 
+Excel row 8: 2 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2025-01-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 300 | BATANGAS-CAVITE | 
+Excel row 9:  |  | TAYAMAAN | TAYAMAAN |  |  |  |  |  |  |  | ROUNDSCAD | 800 | 300 |  | 
+Excel row 10: 3 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2025-01-07 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 990 |  |  | 550 | PARAŇAQUE | 
+Excel row 11: 4 | JESSIE JAMES BARNIDO | TAYAMAAN | TAYAMAAN |  | 2025-01-07 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 720 |  |  | 400 | PARAŇAQUE | 
+Excel row 12: 5 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-01-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 600 | 225 | BATANGAS-CAVITE | 
+Excel row 13: 6 | ANNARON FISH BUYING | BRGY. 7 | BRGY. 7 | / | 2025-01-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 150 | BATANGAS-CAVITE | 
+Excel row 14: 7 | MARK DE JESUS | BRGY. 9 | BRGY. 9 | / | 2025-03-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 300 | BATANGAS-CAVITE | 
+Excel row 15: 8 | CHRISTOPHER MACUHA | BRGY. 7 | BRGY. 7 | / | 2025-03-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 300 | BATANGAS-CAVITE | 
+
+SHEET: JULY BPLO | 116 rows x 15 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of July 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | FEE REQUIRED | 
+Excel row 7: 1 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2025-01-07 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 250 | TAGUIG
+Excel row 8: 2 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2025-01-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 300 | BATANGAS-CAVITE
+Excel row 9:  |  |  |  |  |  |  |  |  |  |  | ROUNDSCAD | 800 | 300 | 
+Excel row 10: 3 | AVELINO FULGENCIO, JR. | TAYAMAAN | TAYAMAAN | / | 2025-01-07 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 990 |  |  | 550 | PARAŇAQUE
+Excel row 11: 4 | JESSIE JAMES BARNIDO | TAYAMAAN | TAYAMAAN |  | 2025-01-07 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 720 |  |  | 400 | PARAŇAQUE
+Excel row 12: 5 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-01-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 600 | 225 | BATANGAS-CAVITE
+Excel row 13: 6 | ANNARON FISH BUYING | BRGY. 7 | BRGY. 7 | / | 2025-01-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 150 | BATANGAS-CAVITE
+Excel row 14: 7 | MARK DE JESUS | BRGY. 9 | BRGY. 9 | / | 2025-03-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 300 | BATANGAS-CAVITE
+Excel row 15: 8 | CHRISTOPHER MACUHA | BRGY. 7 | BRGY. 7 | / | 2025-03-07 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 300 | BATANGAS-CAVITE
+
+SHEET: AUGUST 2025 | 177 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of August 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7: 1 | RUEL DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-02-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 200 | 5 | 75 | ROXAS, ORIENTAL
+Excel row 8: 2 | JAY AR DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-02-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 120 | 3 | 45 | ROXAS, ORIENTAL
+Excel row 9: 3 | MERLY BARRERA | BRGY. 2 | BRGY. 2 | / | 2025-02-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BAGOONG | 1350 | 9 | 450 | BATANGAS
+Excel row 10: 4 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-02-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 600 | 15 | 225 | BATANGAS-CAVITE
+Excel row 11: 5 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-03-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE
+Excel row 12: 6 | ELIZABETH FALQUEZA | WAWA | WAWA | / | 2025-03-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 30 | 450 | CALAPAN
+Excel row 13: 7 | ARSENIA BICO | BRGY. 7 | BRGY. 7 | / | 2025-03-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE
+Excel row 14: 8 | LIMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2025-03-08 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 10 | 250 | TAGUIG
+Excel row 15: 9 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2025-03-08 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 360 |  |  | 8 | 200 | PARAŇAQUE
+
+SHEET: AUG BPLO | 177 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of August 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7: 1 | RUEL DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-02-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 200 | 5 | 75 | ROXAS, ORIENTAL
+Excel row 8: 2 | JAY AR DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-02-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 120 | 3 | 45 | ROXAS, ORIENTAL
+Excel row 9: 3 | MERLY BARRERA | BRGY. 2 | BRGY. 2 | / | 2025-02-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | BAGOONG | 1350 | 9 | 450 | BATANGAS
+Excel row 10: 4 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-02-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 600 | 15 | 225 | BATANGAS-CAVITE
+Excel row 11: 5 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-03-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE
+Excel row 12: 6 | ELIZABETH FALQUEZA | WAWA | WAWA | / | 2025-03-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 30 | 450 | CALAPAN
+Excel row 13: 7 | ARSENIA BICO | BRGY. 7 | BRGY. 7 | / | 2025-03-08 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE
+Excel row 14: 8 | LIMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2025-03-08 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 10 | 250 | TAGUIG
+Excel row 15: 9 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2025-03-08 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 360 |  |  | 8 | 200 | PARAŇAQUE
+
+SHEET: SEPTEMBER 2025 | 135 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of September 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7: 1 | MARRY JANE FALQUEZA | WAWA | WAWA | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE
+Excel row 8: 2 | ELIZABETH FALQUEZA | WAWA | WAWA | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | YF | 400 | 10 | 150 | CALAPAN
+Excel row 9: 3 | HENRY HERMOSA | BRGY. 9 | BRGY. 9 | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ASSORTED FISH | 280 | 7 | 105 | ROXAS, ORIENTAL
+Excel row 10: 4 | ROEL DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | YF | 400 | 10 | 150 | ROXAS, ORIENTAL
+Excel row 11: 5 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 2025-01-09 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 675 |  |  | 15 | 375 | PARAŇAQUE
+Excel row 12: 6 | TOMMY MADERAZO | BRGY. 9 | BRGY. 9 | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 10 | 150 | ROXAS, ORIENTAL
+Excel row 13: 7 | ARSENIA BICO | BRGY. 7 | BRGY. 7 | / | 2025-03-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 10 | 150 | BATANGAS-CAVITE
+Excel row 14: 8 | HENRY HERMOSA | BRGY. 9 | BRGY. 9 | / | 2025-03-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ASSORTED FISH | 280 | 7 | 105 | ROXAS, ORIENTAL
+Excel row 15: 9 | JAY-AR DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-03-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 280 | 7 | 105 | ROXAS, ORIENTAL
+
+SHEET: SEP BPLO | 135 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of September 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7: 1 | MARRY JANE FALQUEZA | WAWA | WAWA | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE
+Excel row 8: 2 | ELIZABETH FALQUEZA | WAWA | WAWA | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | YF | 400 | 10 | 150 | CALAPAN
+Excel row 9: 3 | HENRY HERMOSA | BRGY. 9 | BRGY. 9 | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ASSORTED FISH | 280 | 7 | 105 | ROXAS, ORIENTAL
+Excel row 10: 4 | ROEL DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | YF | 400 | 10 | 150 | ROXAS, ORIENTAL
+Excel row 11: 5 | D & L SEAFOODS | BRGY. 7 | BRGY. 7 | / | 2025-01-09 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 675 |  |  | 15 | 375 | PARAŇAQUE
+Excel row 12: 6 | TOMMY MADERAZO | BRGY. 9 | BRGY. 9 | / | 2025-01-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 10 | 150 | ROXAS, ORIENTAL
+Excel row 13: 7 | ARSENIA BICO | BRGY. 7 | BRGY. 7 | / | 2025-03-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 10 | 150 | BATANGAS-CAVITE
+Excel row 14: 8 | HENRY HERMOSA | BRGY. 9 | BRGY. 9 | / | 2025-03-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ASSORTED FISH | 280 | 7 | 105 | ROXAS, ORIENTAL
+Excel row 15: 9 | JAY-AR DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-03-09 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 280 | 7 | 105 | ROXAS, ORIENTAL
+
+SHEET: OCTOBER 2025 | 236 rows x 20 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of October 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION |  |  |  | 
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED |  |  |  |  | 
+Excel row 7: 1 | BABY OHLO | BRGY. 7 | BRGY. 7 | / | 2025-01-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 30 | 450 | BATANGAS-CAVITE |  |  |  | 
+Excel row 8: 2 | HENRY HERMOSA | BRGY. 9 | BRGY. 9 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | YF | 160 | 4 | 60 | SABLAYAN |  |  |  | 
+Excel row 9: 3 | TOMMY MADERAZO | BRGY. 9 | BRGY. 9 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 160 | 4 | 600 | SABLAYAN |  |  |  | 
+Excel row 10: 4 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1600 | 40 | 600 | BATANGAS-CAVITE |  |  |  | 
+Excel row 11: 5 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE |  |  |  | 
+Excel row 12: 6 | TOMMY MADERAZO | BRGY. 9 | BRGY. 9 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 10 | 150 | ROXAS, ORIENTAL |  |  |  | 
+Excel row 13: 7 | JING JING DATING GINOO | BRGY. 7 | BRGY. 7 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1600 | 40 | 600 | BATANGAS-CAVITE |  |  |  | 
+Excel row 14: 8 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-03-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE |  |  |  | 
+Excel row 15: 9 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-03-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 2000 | 50 | 750 | BATANGAS-CAVITE | TOTAL | 366825 | 1005685 | 1372510
+
+SHEET: OCTOBER BPLO | 236 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of October 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7: 1 | BABY OHLO | BRGY. 7 | BRGY. 7 | / | 2025-01-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 30 | 450 | BATANGAS-CAVITE
+Excel row 8: 2 | HENRY HERMOSA | BRGY. 9 | BRGY. 9 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | YF | 160 | 4 | 60 | SABLAYAN
+Excel row 9: 3 | TOMMY MADERAZO | BRGY. 9 | BRGY. 9 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 160 | 4 | 600 | SABLAYAN
+Excel row 10: 4 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1600 | 40 | 600 | BATANGAS-CAVITE
+Excel row 11: 5 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE
+Excel row 12: 6 | TOMMY MADERAZO | BRGY. 9 | BRGY. 9 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 10 | 150 | ROXAS, ORIENTAL
+Excel row 13: 7 | JING JING DATING GINOO | BRGY. 7 | BRGY. 7 | / | 2025-02-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1600 | 40 | 600 | BATANGAS-CAVITE
+Excel row 14: 8 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-03-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 800 | 20 | 300 | BATANGAS-CAVITE
+Excel row 15: 9 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-03-10 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 2000 | 50 | 750 | BATANGAS-CAVITE
+
+SHEET: NOVEMBER 2025 | 149 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of November 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7: 1 | RUEL DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-01-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 10 | 150 | SABLAYAN
+Excel row 8: 2 | LEO SOLDIVILLA | BRGY. 7 | BRGY. 7 | / | 2025-01-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 160 | 4 | 60 | SABLAYAN
+Excel row 9:  |  | BRGY. 7 | BRGY. 7 |  |  |  |  |  |  |  | YF | 160 | 4 | 60 | 
+Excel row 10: 3 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2025-01-11 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 900 |  |  | 20 | 500 | PARAŇAQUE
+Excel row 11: 4 | JESSIE JAMES BERNARDO | TAYAMAAN | TAYAMAAN | / | 2025-01-11 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 400 |  |  | 10 | 250 | PARAŇAQUE
+Excel row 12: 5 | NOLI CORONA | WAWA | WAWA | / | 2025-01-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 120 | 3 | 45 | PUERTO
+Excel row 13: 6 | NOLI CORONA | WAWA | WAWA | / | 2025-01-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 160 | 4 | 60 | PUERTO
+Excel row 14: 7 | ROCHELLE VERSOSA | WAWA | WAWA | / | 2025-02-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 320 | 8 | 120 | ABRA DE ILOG
+Excel row 15: 8 | GESSELE NAMBAYAN | BRGY. 6 | BRGY. 6 | / | 2025-02-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 800 | 20 | 300 | BATANGAS-CAVITE
+
+SHEET: NOVEMBER BPLO | 149 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of November 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7:  | RUEL DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-01-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 10 | 150 | SABLAYAN
+Excel row 8:  | LEO SOLDIVILLA | BRGY. 7 | BRGY. 7 | / | 2025-01-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 160 | 4 | 60 | SABLAYAN
+Excel row 9:  |  | BRGY. 7 | BRGY. 7 |  |  |  |  |  |  |  | YF | 160 | 4 | 60 | 
+Excel row 10:  | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2025-01-11 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 900 |  |  | 20 | 500 | PARAŇAQUE
+Excel row 11:  | JESSIE JAMES BERNARDO | TAYAMAAN | TAYAMAAN | / | 2025-01-11 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 400 |  |  | 10 | 250 | PARAŇAQUE
+Excel row 12:  | NOLI CORONA | WAWA | WAWA | / | 2025-01-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 120 | 3 | 45 | PUERTO
+Excel row 13:  | NOLI CORONA | WAWA | WAWA | / | 2025-01-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 160 | 4 | 60 | PUERTO
+Excel row 14:  | ROCHELLE VERSOSA | WAWA | WAWA | / | 2025-02-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 320 | 8 | 120 | ABRA DE ILOG
+Excel row 15:  | GESSELE NAMBAYAN | BRGY. 6 | BRGY. 6 | / | 2025-02-11 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 800 | 20 | 300 | BATANGAS-CAVITE
+
+SHEET: NOVEMBER 2025 (2) | 75 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of December 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7: 1 | RUEL DELOS SANTOS | BRGY. 9 | BRGY. 9 | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 400 | 10 | 150 | SABLAYAN
+Excel row 8: 2 | LEO SOLDIVILLA | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 160 | 4 | 60 | SABLAYAN
+Excel row 9:  |  | BRGY. 7 | BRGY. 7 |  |  |  |  |  |  |  | YF | 160 | 4 | 60 | 
+Excel row 10: 3 | LEMUEL ALCARAZ | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 900 |  |  | 20 | 500 | PARAŇAQUE
+Excel row 11: 4 | JESSIE JAMES BERNARDO | TAYAMAAN | TAYAMAAN | / | 2025-01-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 400 |  |  | 10 | 250 | PARAŇAQUE
+Excel row 12: 5 | NOLI CORONA | WAWA | WAWA | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 120 | 3 | 45 | PUERTO
+Excel row 13: 6 | NOLI CORONA | WAWA | WAWA | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 160 | 4 | 60 | PUERTO
+Excel row 14: 7 | ROCHELLE VERSOSA | WAWA | WAWA | / | 2025-02-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 320 | 8 | 120 | ABRA DE ILOG
+Excel row 15: 8 | GESSELE NAMBAYAN | BRGY. 6 | BRGY. 6 | / | 2025-02-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | ROUNDSCAD | 800 | 20 | 300 | BATANGAS-CAVITE
+
+SHEET: DECEMBER | 141 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of December 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7: 1 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 30 | 450 | BATANGAS-CAVITE
+Excel row 8: 2 | JOJET PATAL | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 2400 | 60 | 900 | BATANGAS-CAVITE
+Excel row 9: 3 | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 315 |  |  | 7 | 75 | BATANGAS
+Excel row 10: 4 | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1600 | 40 | 600 | BATANGAS-CAVITE
+Excel row 11: 5 | EFREN PIOL | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 10 | 250 | PARAŇAQUE
+Excel row 12: 6 | JAY-AR DELOS SANTOS | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 120 | 3 | 45 | SABLAYAN
+Excel row 13:  |  | BRGY. 7 | BRGY. 7 |  |  |  |  |  |  |  | YF | 80 | 2 | 30 | 
+Excel row 14: 7 | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-02-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1000 | 40 | 600 | BATANGAS-CAVITE
+Excel row 15:  |  | TAYAMAAN | TAYAMAAN |  |  |  |  |  |  |  | DURADO | 800 | 20 | 300 | 
+
+SHEET: DECEMBER BPLO | 147 rows x 16 columns
+Excel row 1: MARINE MUNICIPAL FISHERIES PRODUCTION MONITORING SHEET  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 2: For the Month of December 2025 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 3:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 4: MUNICIPALITY: MAMBURAO |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Excel row 5: NO. | NAME OF OPERATOR | NAME OF BARANGAY | HOMEPORT | MOTORIZED | DATE OF SHIPMENT | FISHERMAN (NO)  | TYPE OF GEAR USED                          | FISHING DAYS         (NO) | VOLUME OF PRODUCTION (KGS) |  |  |  |  |  | MARKET DESTINATION
+Excel row 6:  |  |  |  |  |  |  |  |  | TUNA SPECIES        ( Pls. Specify) | TUNA                                  | OTHER SPECIES      (Pls. Specify) | OTHER SPECIES     | QUANTITY (BOX/PC) | FEE REQUIRED | 
+Excel row 7:  | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1200 | 30 | 450 | BATANGAS-CAVITE
+Excel row 8:  | JOJET PATAL | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 2400 | 60 | 900 | BATANGAS-CAVITE
+Excel row 9:  | A & E FISH TRADING | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 315 |  |  | 7 | 75 | BATANGAS
+Excel row 10:  | EVELYN PESIGAN | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1600 | 40 | 600 | BATANGAS-CAVITE
+Excel row 11:  | EFREN PIOL | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 4 PERSON | HOOK AND LINE | 7 DAYS | YFT | 450 |  |  | 10 | 250 | PARAŇAQUE
+Excel row 12:  | JAY-AR DELOS SANTOS | BRGY. 7 | BRGY. 7 | / | 2025-01-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 120 | 3 | 45 | SABLAYAN
+Excel row 13:  |  | BRGY. 7 | BRGY. 7 |  |  |  |  |  |  |  | YF | 80 | 2 | 30 | 
+Excel row 14:  | LILYBETH ALASTRE | TAYAMAAN | TAYAMAAN | / | 2025-02-12 00:00:00 | 2 PERSON | HOOK AND LINE | 3 DAYS |  |  | SKIP JACK | 1000 | 40 | 600 | BATANGAS-CAVITE
+Excel row 15:  |  | TAYAMAAN | TAYAMAAN |  |  |  |  |  |  |  | DURADO | 800 | 20 | 300 | 
