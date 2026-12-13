@@ -1,0 +1,1105 @@
+
+====================================================================================================
+TARGET EXCEL ROW: 16
+====================================================================================================
+
+EXCEL ROW 14
+A14 = 8 [style_id=11]
+B14 = 'AVELINO FULGENCIO, JR.' [style_id=12]
+C14 = 'TAYAMAAN' [style_id=13]
+D14 = 'TAYAMAAN' [style_id=13]
+E14 = '/' [style_id=14]
+F14 = datetime.datetime(2024, 10, 12, 0, 0) [style_id=15]
+G14 = '2 PERSON' [style_id=16]
+H14 = 'HOOK AND LINE' [style_id=17]
+I14 = '3 DAYS' [style_id=16]
+L14 = 'YF' [style_id=16]
+M14 = 400 [style_id=63]
+N14 = 150 [style_id=16]
+O14 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 15
+A15 = 9 [style_id=11]
+B15 = 'EVELYN PESIGAN' [style_id=12]
+C15 = 'BRGY. 7' [style_id=13]
+D15 = 'BRGY. 7' [style_id=13]
+E15 = '/' [style_id=14]
+F15 = datetime.datetime(2024, 10, 12, 0, 0) [style_id=15]
+G15 = '2 PERSON' [style_id=16]
+H15 = 'HOOK AND LINE' [style_id=17]
+I15 = '3 DAYS' [style_id=16]
+L15 = 'ROUNDSCAD' [style_id=16]
+M15 = 800 [style_id=63]
+N15 = 300 [style_id=16]
+O15 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 16
+L16 = 'SKIP JACK' [style_id=16]
+M16 = 400 [style_id=63]
+N16 = 150 [style_id=16]
+
+EXCEL ROW 17
+A17 = 10 [style_id=11]
+B17 = 'LEMUEL ALCARAZ' [style_id=12]
+C17 = 'BRGY. 7' [style_id=13]
+D17 = 'BRGY. 7' [style_id=13]
+E17 = '/' [style_id=14]
+F17 = '12/14/2024' [style_id=15]
+G17 = '4 PERSON' [style_id=16]
+H17 = 'HOOK AND LINE' [style_id=17]
+I17 = '7 DAYS' [style_id=16]
+J17 = 'YFT' [style_id=16]
+K17 = 270 [style_id=16]
+N17 = 150 [style_id=16]
+O17 = 'TAGUIG' [style_id=12]
+
+EXCEL ROW 18
+A18 = 11 [style_id=11]
+B18 = 'LEMUEL ALCARAZ' [style_id=12]
+C18 = 'BRGY. 7' [style_id=13]
+D18 = 'BRGY. 7' [style_id=13]
+E18 = '/' [style_id=14]
+F18 = '12/14/2024' [style_id=15]
+G18 = '4 PERSON' [style_id=16]
+H18 = 'HOOK AND LINE' [style_id=17]
+I18 = '7 DAYS' [style_id=16]
+J18 = 'YFT' [style_id=16]
+K18 = 675 [style_id=16]
+N18 = 375 [style_id=16]
+O18 = 'PARAŇAQUE' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 28
+====================================================================================================
+
+EXCEL ROW 26
+A26 = 19 [style_id=11]
+B26 = 'JHON PAUL MAPOY' [style_id=12]
+C26 = 'BRGY. 2' [style_id=13]
+D26 = 'BRGY. 2' [style_id=13]
+E26 = '/' [style_id=14]
+F26 = '12/15/2024' [style_id=15]
+G26 = '2 PERSON' [style_id=16]
+H26 = 'HOOK AND LINE' [style_id=17]
+I26 = '3 DAYS' [style_id=16]
+L26 = 'SKIP JACK' [style_id=16]
+M26 = 300 [style_id=63]
+N26 = 105 [style_id=16]
+
+EXCEL ROW 27
+A27 = 20 [style_id=11]
+B27 = 'MARK DE JESUS' [style_id=12]
+C27 = 'BRGY. 9' [style_id=13]
+D27 = 'BRGY. 9' [style_id=13]
+E27 = '/' [style_id=14]
+F27 = '12/15/2024' [style_id=15]
+G27 = '2 PERSON' [style_id=16]
+H27 = 'HOOK AND LINE' [style_id=17]
+I27 = '3 DAYS' [style_id=16]
+L27 = 'SKIP JACK' [style_id=16]
+M27 = 400 [style_id=63]
+N27 = 150 [style_id=16]
+O27 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 28
+L28 = 'ROUNDSCAD' [style_id=16]
+M28 = 400 [style_id=63]
+N28 = 150 [style_id=16]
+
+EXCEL ROW 29
+A29 = 21 [style_id=11]
+B29 = 'RONALD PIOL' [style_id=12]
+C29 = 'BRGY. 7' [style_id=13]
+D29 = 'BRGY. 7' [style_id=13]
+E29 = '/' [style_id=14]
+F29 = '12/15/2024' [style_id=15]
+G29 = '4 PERSON' [style_id=16]
+H29 = 'HOOK AND LINE' [style_id=17]
+I29 = '7 DAYS' [style_id=16]
+J29 = 'YFT' [style_id=16]
+K29 = 360 [style_id=16]
+N29 = 200 [style_id=16]
+O29 = 'PARAŇAQUE' [style_id=12]
+
+EXCEL ROW 30
+A30 = 22 [style_id=11]
+B30 = 'LEMUEL ALCARAZ' [style_id=64]
+C30 = 'BRGY. 7' [style_id=13]
+D30 = 'BRGY. 7' [style_id=13]
+E30 = '/' [style_id=14]
+F30 = '12/15/2024' [style_id=15]
+G30 = '4 PERSON' [style_id=16]
+H30 = 'HOOK AND LINE' [style_id=17]
+I30 = '7 DAYS' [style_id=16]
+J30 = 'YFT' [style_id=16]
+K30 = 250 [style_id=63]
+N30 = 125 [style_id=16]
+O30 = 'TAGUIG' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 35
+====================================================================================================
+
+EXCEL ROW 33
+A33 = 25 [style_id=11]
+B33 = 'HENRY HERMOSA' [style_id=12]
+C33 = 'BRGY. 9' [style_id=13]
+D33 = 'BRGY. 9' [style_id=13]
+E33 = '/' [style_id=14]
+F33 = '12/17/2024' [style_id=15]
+G33 = '2 PERSON' [style_id=16]
+H33 = 'HOOK AND LINE' [style_id=17]
+I33 = '3 DAYS' [style_id=16]
+L33 = 'DURADO' [style_id=16]
+M33 = 380 [style_id=63]
+N33 = 120 [style_id=16]
+O33 = 'ORIENTAL MINDORO' [style_id=12]
+
+EXCEL ROW 34
+A34 = 26 [style_id=11]
+B34 = 'EVELYN PESIGAN' [style_id=12]
+C34 = 'BRGY. 7' [style_id=13]
+D34 = 'BRGY. 7' [style_id=13]
+E34 = '/' [style_id=14]
+F34 = '12/17/2024' [style_id=15]
+G34 = '2 PERSON' [style_id=16]
+H34 = 'HOOK AND LINE' [style_id=17]
+I34 = '3 DAYS' [style_id=16]
+L34 = 'SKIP JACK' [style_id=16]
+M34 = 400 [style_id=63]
+N34 = 150 [style_id=16]
+O34 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 35
+L35 = 'DURADO' [style_id=16]
+M35 = 400 [style_id=63]
+N35 = 150 [style_id=16]
+
+EXCEL ROW 36
+A36 = 27 [style_id=11]
+B36 = 'D & L SEAFOODS' [style_id=12]
+C36 = 'BRGY. 7' [style_id=13]
+D36 = 'BRGY. 7' [style_id=13]
+E36 = '/' [style_id=14]
+F36 = '12/17/2024' [style_id=15]
+G36 = '4 PERSON' [style_id=16]
+H36 = 'HOOK AND LINE' [style_id=17]
+I36 = '7 DAYS' [style_id=16]
+J36 = 'YFT' [style_id=16]
+K36 = 540 [style_id=16]
+N36 = 300 [style_id=16]
+O36 = 'PARAŇAQUE' [style_id=12]
+
+EXCEL ROW 37
+A37 = 28 [style_id=11]
+B37 = 'WAY MAKER' [style_id=12]
+C37 = 'TAYAMAAN' [style_id=13]
+D37 = 'TAYAMAAN' [style_id=13]
+E37 = '/' [style_id=14]
+F37 = '12/17/2024' [style_id=15]
+G37 = '2 PERSON' [style_id=16]
+H37 = 'HOOK AND LINE' [style_id=17]
+I37 = '3 DAYS' [style_id=16]
+L37 = 'ROUND SCAD' [style_id=16]
+M37 = 800 [style_id=63]
+N37 = 300 [style_id=16]
+O37 = 'BATANGAS-CAVITE' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 39
+====================================================================================================
+
+EXCEL ROW 37
+A37 = 28 [style_id=11]
+B37 = 'WAY MAKER' [style_id=12]
+C37 = 'TAYAMAAN' [style_id=13]
+D37 = 'TAYAMAAN' [style_id=13]
+E37 = '/' [style_id=14]
+F37 = '12/17/2024' [style_id=15]
+G37 = '2 PERSON' [style_id=16]
+H37 = 'HOOK AND LINE' [style_id=17]
+I37 = '3 DAYS' [style_id=16]
+L37 = 'ROUND SCAD' [style_id=16]
+M37 = 800 [style_id=63]
+N37 = 300 [style_id=16]
+O37 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 38
+A38 = 29 [style_id=11]
+B38 = 'EVELYN PESIGAN' [style_id=12]
+C38 = 'BRGY. 7' [style_id=13]
+D38 = 'BRGY. 7' [style_id=13]
+E38 = '/' [style_id=14]
+F38 = '12/17/2024' [style_id=15]
+G38 = '2 PERSON' [style_id=16]
+H38 = 'HOOK AND LINE' [style_id=17]
+I38 = '3 DAYS' [style_id=16]
+L38 = 'SKIP JACK' [style_id=16]
+M38 = 200 [style_id=63]
+N38 = 75 [style_id=16]
+O38 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 39
+L39 = 'DURADO' [style_id=16]
+M39 = 200 [style_id=63]
+N39 = 75 [style_id=16]
+
+EXCEL ROW 40
+A40 = 30 [style_id=11]
+B40 = 'ARSENIA BICO' [style_id=12]
+C40 = 'BRGY. 7' [style_id=13]
+D40 = 'BRGY. 7' [style_id=13]
+E40 = '/' [style_id=14]
+F40 = '12/18/2024' [style_id=15]
+G40 = '2 PERSON' [style_id=16]
+H40 = 'HOOK AND LINE' [style_id=17]
+I40 = '3 DAYS' [style_id=16]
+L40 = 'ROUNDSCAD' [style_id=16]
+M40 = 800 [style_id=63]
+N40 = 300 [style_id=16]
+O40 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 41
+A41 = 31 [style_id=11]
+B41 = 'MARRY JANE FALQUEZA' [style_id=12]
+C41 = 'WAWA' [style_id=13]
+D41 = 'WAWA' [style_id=13]
+E41 = '/' [style_id=14]
+F41 = '12/18/2024' [style_id=15]
+G41 = '2 PERSON' [style_id=16]
+H41 = 'HOOK AND LINE' [style_id=17]
+I41 = '3 DAYS' [style_id=16]
+L41 = 'SKIP JACK' [style_id=16]
+M41 = 400 [style_id=63]
+N41 = 150 [style_id=16]
+O41 = 'PUERTO' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 54
+====================================================================================================
+
+EXCEL ROW 52
+A52 = 42 [style_id=11]
+B52 = 'LEMUEL ALCARAZ' [style_id=12]
+C52 = 'BRGY. 7' [style_id=13]
+D52 = 'BRGY. 7' [style_id=13]
+E52 = '/' [style_id=14]
+F52 = '12/25/2024' [style_id=15]
+G52 = '4 PERSON' [style_id=16]
+H52 = 'HOOK AND LINE' [style_id=17]
+I52 = '7 DAYS' [style_id=16]
+J52 = 'YFT' [style_id=50]
+K52 = 900 [style_id=16]
+N52 = 500 [style_id=16]
+O52 = 'TAGUIG' [style_id=12]
+
+EXCEL ROW 53
+A53 = 43 [style_id=11]
+B53 = 'EVELYN PESIGAN' [style_id=12]
+C53 = 'BRGY. 7' [style_id=13]
+D53 = 'BRGY. 7' [style_id=13]
+E53 = '/' [style_id=14]
+F53 = '12/25/2024' [style_id=15]
+G53 = '2 PERSON' [style_id=16]
+H53 = 'HOOK AND LINE' [style_id=17]
+I53 = '3 DAYS' [style_id=16]
+L53 = 'SKIP JACK' [style_id=16]
+M53 = 800 [style_id=16]
+N53 = 300 [style_id=16]
+O53 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 54
+L54 = 'YF' [style_id=16]
+M54 = 400 [style_id=16]
+N54 = 150 [style_id=16]
+
+EXCEL ROW 55
+A55 = 44 [style_id=11]
+B55 = 'EVELYN PESIGAN' [style_id=12]
+C55 = 'BRGY. 7' [style_id=13]
+D55 = 'BRGY. 7' [style_id=13]
+E55 = '/' [style_id=14]
+F55 = '12/25/2024' [style_id=15]
+G55 = '2 PERSON' [style_id=16]
+H55 = 'HOOK AND LINE' [style_id=17]
+I55 = '3 DAYS' [style_id=16]
+L55 = 'YF' [style_id=16]
+M55 = 800 [style_id=16]
+N55 = 300 [style_id=16]
+O55 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 56
+A56 = 45 [style_id=11]
+B56 = 'CHRISTOPHER MACUHA' [style_id=12]
+C56 = 'BRGY. 7' [style_id=13]
+D56 = 'BRGY. 7' [style_id=13]
+E56 = '/' [style_id=14]
+F56 = '12/27/2024' [style_id=15]
+G56 = '2 PERSON' [style_id=16]
+H56 = 'HOOK AND LINE' [style_id=17]
+I56 = '3 DAYS' [style_id=16]
+L56 = 'SKIP JACK' [style_id=16]
+M56 = 800 [style_id=16]
+N56 = 300 [style_id=16]
+O56 = 'BATANGAS-CAVITE' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 63
+====================================================================================================
+
+EXCEL ROW 61
+A61 = 50 [style_id=11]
+B61 = 'EVELYN PESIGAN' [style_id=12]
+C61 = 'BRGY. 7' [style_id=13]
+D61 = 'BRGY. 7' [style_id=13]
+E61 = '/' [style_id=14]
+F61 = '12/27/2024' [style_id=15]
+G61 = '2 PERSON' [style_id=16]
+H61 = 'HOOK AND LINE' [style_id=17]
+I61 = '3 DAYS' [style_id=16]
+L61 = 'SKIP JACK' [style_id=16]
+M61 = 800 [style_id=16]
+N61 = 300 [style_id=16]
+O61 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 62
+A62 = 51 [style_id=11]
+B62 = 'ARSENIA BICO' [style_id=12]
+C62 = 'BRGY. 7' [style_id=13]
+D62 = 'BRGY. 7' [style_id=13]
+E62 = '/' [style_id=14]
+F62 = '12/27/2024' [style_id=15]
+G62 = '2 PERSON' [style_id=16]
+H62 = 'HOOK AND LINE' [style_id=17]
+I62 = '3 DAYS' [style_id=16]
+L62 = 'SKIP JACK' [style_id=16]
+M62 = 600 [style_id=16]
+N62 = 225 [style_id=16]
+O62 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 63
+L63 = 'YF' [style_id=16]
+M63 = 400 [style_id=16]
+N63 = 150 [style_id=16]
+
+EXCEL ROW 64
+A64 = 52 [style_id=11]
+B64 = 'RONALD PIOL' [style_id=12]
+C64 = 'BRGY. 7' [style_id=13]
+D64 = 'BRGY. 7' [style_id=13]
+E64 = '/' [style_id=14]
+F64 = '12/28/2024' [style_id=15]
+G64 = '4 PERSON' [style_id=16]
+H64 = 'HOOK AND LINE' [style_id=17]
+I64 = '7 DAYS' [style_id=16]
+J64 = 'YFT' [style_id=50]
+K64 = 900 [style_id=16]
+N64 = 500 [style_id=16]
+O64 = 'PARAŇAQUE' [style_id=12]
+
+EXCEL ROW 65
+A65 = 53 [style_id=11]
+B65 = 'D & L SEAFOODS' [style_id=12]
+C65 = 'BRGY. 7' [style_id=13]
+D65 = 'BRGY. 7' [style_id=13]
+E65 = '/' [style_id=14]
+F65 = '12/28/2024' [style_id=15]
+G65 = '4 PERSON' [style_id=16]
+H65 = 'HOOK AND LINE' [style_id=17]
+I65 = '7 DAYS' [style_id=16]
+J65 = 'YFT' [style_id=50]
+K65 = 1125 [style_id=16]
+N65 = 625 [style_id=16]
+O65 = 'PARAŇAQUE' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 67
+====================================================================================================
+
+EXCEL ROW 65
+A65 = 53 [style_id=11]
+B65 = 'D & L SEAFOODS' [style_id=12]
+C65 = 'BRGY. 7' [style_id=13]
+D65 = 'BRGY. 7' [style_id=13]
+E65 = '/' [style_id=14]
+F65 = '12/28/2024' [style_id=15]
+G65 = '4 PERSON' [style_id=16]
+H65 = 'HOOK AND LINE' [style_id=17]
+I65 = '7 DAYS' [style_id=16]
+J65 = 'YFT' [style_id=50]
+K65 = 1125 [style_id=16]
+N65 = 625 [style_id=16]
+O65 = 'PARAŇAQUE' [style_id=12]
+
+EXCEL ROW 66
+A66 = 54 [style_id=11]
+B66 = 'GESELLE NAMBAYAN' [style_id=12]
+C66 = 'WAWA' [style_id=13]
+D66 = 'WAWA' [style_id=13]
+E66 = '/' [style_id=14]
+F66 = '12/28/2024' [style_id=15]
+G66 = '2 PERSON' [style_id=16]
+H66 = 'HOOK AND LINE' [style_id=17]
+I66 = '3 DAYS' [style_id=16]
+L66 = 'SKIP JACK' [style_id=16]
+M66 = 800 [style_id=16]
+N66 = 300 [style_id=16]
+O66 = 'CALAPAN' [style_id=12]
+
+EXCEL ROW 67
+L67 = 'YF' [style_id=16]
+M67 = 800 [style_id=16]
+N67 = 300 [style_id=16]
+
+EXCEL ROW 68
+A68 = 55 [style_id=11]
+B68 = 'EVELYN PESIGAN' [style_id=12]
+C68 = 'BRGY. 7' [style_id=13]
+D68 = 'BRGY. 7' [style_id=13]
+E68 = '/' [style_id=14]
+F68 = '12/28/2024' [style_id=15]
+G68 = '2 PERSON' [style_id=16]
+H68 = 'HOOK AND LINE' [style_id=17]
+I68 = '3 DAYS' [style_id=16]
+L68 = 'YF' [style_id=16]
+M68 = 800 [style_id=16]
+N68 = 300 [style_id=16]
+O68 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 69
+A69 = 56 [style_id=11]
+B69 = 'D & L SEAFOODS' [style_id=12]
+C69 = 'BRGY. 7' [style_id=13]
+D69 = 'BRGY. 7' [style_id=13]
+E69 = '/' [style_id=14]
+F69 = '12/28/2024' [style_id=15]
+G69 = '4 PERSON' [style_id=16]
+H69 = 'HOOK AND LINE' [style_id=17]
+I69 = '7 DAYS' [style_id=16]
+J69 = 'YFT' [style_id=50]
+K69 = 405 [style_id=16]
+N69 = 225 [style_id=16]
+O69 = 'PARAŇAQUE' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 75
+====================================================================================================
+
+EXCEL ROW 73
+A73 = 60 [style_id=11]
+B73 = 'EVELYN PESIGAN' [style_id=12]
+C73 = 'BRGY. 7' [style_id=13]
+D73 = 'BRGY. 7' [style_id=13]
+E73 = '/' [style_id=14]
+F73 = '12/29/2024' [style_id=15]
+G73 = '2 PERSON' [style_id=16]
+H73 = 'HOOK AND LINE' [style_id=17]
+I73 = '3 DAYS' [style_id=16]
+L73 = 'SKIP JACK' [style_id=16]
+M73 = 1200 [style_id=16]
+N73 = 450 [style_id=16]
+O73 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 74
+A74 = 61 [style_id=11]
+B74 = 'LEONARDO BERNARDO' [style_id=12]
+C74 = 'BRGY. 9' [style_id=13]
+D74 = 'BRGY. 9' [style_id=13]
+E74 = '/' [style_id=14]
+F74 = '12/30/024' [style_id=15]
+G74 = '2 PERSON' [style_id=16]
+H74 = 'HOOK AND LINE' [style_id=17]
+I74 = '3 DAYS' [style_id=16]
+L74 = 'SKIP JACK' [style_id=16]
+M74 = 400 [style_id=16]
+N74 = 150 [style_id=16]
+O74 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 75
+L75 = 'YF' [style_id=16]
+M75 = 400 [style_id=16]
+N75 = 150 [style_id=16]
+
+EXCEL ROW 76
+A76 = 62 [style_id=11]
+B76 = 'EVELYN PESIGAN' [style_id=12]
+C76 = 'BRGY. 7' [style_id=13]
+D76 = 'BRGY. 7' [style_id=13]
+E76 = '/' [style_id=14]
+F76 = '12/30/024' [style_id=15]
+G76 = '2 PERSON' [style_id=16]
+H76 = 'HOOK AND LINE' [style_id=17]
+I76 = '3 DAYS' [style_id=16]
+L76 = 'SKIP JACK' [style_id=16]
+M76 = 800 [style_id=16]
+N76 = 300 [style_id=16]
+O76 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 77
+A77 = 63 [style_id=11]
+B77 = 'AVELINO FULGENCIO, JR.' [style_id=12]
+C77 = 'TAYAMAAN' [style_id=13]
+D77 = 'TAYAMAAN' [style_id=13]
+E77 = '/' [style_id=14]
+F77 = '12/30/024' [style_id=15]
+G77 = '4 PERSON' [style_id=16]
+H77 = 'HOOK AND LINE' [style_id=17]
+I77 = '7 DAYS' [style_id=16]
+J77 = 'YFT' [style_id=50]
+K77 = 450 [style_id=16]
+L77 = 'SKIP JACK' [style_id=16]
+M77 = 400 [style_id=16]
+N77 = '250/150' [style_id=16]
+O77 = 'BATANGAS-CAVITE/ PARAŇAQUE' [style_id=66]
+
+====================================================================================================
+TARGET EXCEL ROW: 77
+====================================================================================================
+
+EXCEL ROW 75
+L75 = 'YF' [style_id=16]
+M75 = 400 [style_id=16]
+N75 = 150 [style_id=16]
+
+EXCEL ROW 76
+A76 = 62 [style_id=11]
+B76 = 'EVELYN PESIGAN' [style_id=12]
+C76 = 'BRGY. 7' [style_id=13]
+D76 = 'BRGY. 7' [style_id=13]
+E76 = '/' [style_id=14]
+F76 = '12/30/024' [style_id=15]
+G76 = '2 PERSON' [style_id=16]
+H76 = 'HOOK AND LINE' [style_id=17]
+I76 = '3 DAYS' [style_id=16]
+L76 = 'SKIP JACK' [style_id=16]
+M76 = 800 [style_id=16]
+N76 = 300 [style_id=16]
+O76 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 77
+A77 = 63 [style_id=11]
+B77 = 'AVELINO FULGENCIO, JR.' [style_id=12]
+C77 = 'TAYAMAAN' [style_id=13]
+D77 = 'TAYAMAAN' [style_id=13]
+E77 = '/' [style_id=14]
+F77 = '12/30/024' [style_id=15]
+G77 = '4 PERSON' [style_id=16]
+H77 = 'HOOK AND LINE' [style_id=17]
+I77 = '7 DAYS' [style_id=16]
+J77 = 'YFT' [style_id=50]
+K77 = 450 [style_id=16]
+L77 = 'SKIP JACK' [style_id=16]
+M77 = 400 [style_id=16]
+N77 = '250/150' [style_id=16]
+O77 = 'BATANGAS-CAVITE/ PARAŇAQUE' [style_id=66]
+
+EXCEL ROW 78
+A78 = 64 [style_id=11]
+B78 = 'RANDY CASCALLA' [style_id=12]
+C78 = 'BRGY. 9' [style_id=13]
+D78 = 'BRGY. 9' [style_id=13]
+E78 = '/' [style_id=14]
+F78 = '12/30/024' [style_id=15]
+G78 = '2 PERSON' [style_id=16]
+H78 = 'HOOK AND LINE' [style_id=17]
+I78 = '3 DAYS' [style_id=16]
+L78 = 'YF' [style_id=16]
+M78 = 1200 [style_id=16]
+N78 = 450 [style_id=16]
+O78 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 79
+A79 = 65 [style_id=11]
+B79 = 'ENRIQUEZ  CUSTODIO FISH TRADING' [style_id=66]
+C79 = 'BRGY. 9' [style_id=13]
+D79 = 'BRGY. 9' [style_id=13]
+E79 = '/' [style_id=14]
+F79 = '12/30/024' [style_id=15]
+G79 = '2 PERSON' [style_id=16]
+H79 = 'HOOK AND LINE' [style_id=17]
+I79 = '3 DAYS' [style_id=16]
+L79 = 'SKIP JACK' [style_id=16]
+M79 = 800 [style_id=16]
+N79 = 300 [style_id=16]
+O79 = 'BATANGAS-CAVITE' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 80
+====================================================================================================
+
+EXCEL ROW 78
+A78 = 64 [style_id=11]
+B78 = 'RANDY CASCALLA' [style_id=12]
+C78 = 'BRGY. 9' [style_id=13]
+D78 = 'BRGY. 9' [style_id=13]
+E78 = '/' [style_id=14]
+F78 = '12/30/024' [style_id=15]
+G78 = '2 PERSON' [style_id=16]
+H78 = 'HOOK AND LINE' [style_id=17]
+I78 = '3 DAYS' [style_id=16]
+L78 = 'YF' [style_id=16]
+M78 = 1200 [style_id=16]
+N78 = 450 [style_id=16]
+O78 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 79
+A79 = 65 [style_id=11]
+B79 = 'ENRIQUEZ  CUSTODIO FISH TRADING' [style_id=66]
+C79 = 'BRGY. 9' [style_id=13]
+D79 = 'BRGY. 9' [style_id=13]
+E79 = '/' [style_id=14]
+F79 = '12/30/024' [style_id=15]
+G79 = '2 PERSON' [style_id=16]
+H79 = 'HOOK AND LINE' [style_id=17]
+I79 = '3 DAYS' [style_id=16]
+L79 = 'SKIP JACK' [style_id=16]
+M79 = 800 [style_id=16]
+N79 = 300 [style_id=16]
+O79 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 80
+L80 = 'YF' [style_id=16]
+M80 = 400 [style_id=16]
+N80 = 150 [style_id=16]
+
+EXCEL ROW 81
+A81 = 66 [style_id=11]
+B81 = 'A & E FISH TRADING' [style_id=12]
+C81 = 'BRGY. 7' [style_id=13]
+D81 = 'BRGY. 7' [style_id=13]
+E81 = '/' [style_id=14]
+F81 = '12/31/024' [style_id=15]
+G81 = '4 PERSON' [style_id=16]
+H81 = 'HOOK AND LINE' [style_id=17]
+I81 = '7 DAYS' [style_id=16]
+J81 = 'YFT' [style_id=50]
+K81 = 950 [style_id=16]
+N81 = 525 [style_id=16]
+O81 = 'BATANGAS' [style_id=12]
+
+EXCEL ROW 82
+A82 = 67 [style_id=11]
+B82 = 'NK FISH TRADING' [style_id=12]
+C82 = 'BRGY. 2' [style_id=13]
+D82 = 'BRGY. 2' [style_id=13]
+E82 = '/' [style_id=14]
+F82 = datetime.datetime(2025, 1, 1, 0, 0) [style_id=15]
+G82 = '2 PERSON' [style_id=16]
+H82 = 'HOOK AND LINE' [style_id=17]
+I82 = '3 DAYS' [style_id=16]
+L82 = 'SKIP JACK' [style_id=16]
+M82 = 1200 [style_id=16]
+N82 = 450 [style_id=16]
+O82 = 'BATANGAS-CAVITE' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 87
+====================================================================================================
+
+EXCEL ROW 85
+A85 = 70 [style_id=11]
+B85 = 'AVELINO FULGENCIO, JR.' [style_id=12]
+C85 = 'TAYAMAAN' [style_id=13]
+D85 = 'TAYAMAAN' [style_id=13]
+E85 = '/' [style_id=14]
+F85 = datetime.datetime(2025, 2, 1, 0, 0) [style_id=15]
+G85 = '4 PERSON' [style_id=16]
+H85 = 'HOOK AND LINE' [style_id=17]
+I85 = '7 DAYS' [style_id=16]
+J85 = 'YFT' [style_id=50]
+K85 = 450 [style_id=16]
+N85 = 150 [style_id=16]
+O85 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 86
+A86 = 71 [style_id=11]
+B86 = 'NORMINDA FRANCISCO' [style_id=12]
+C86 = 'TAYAMAAN' [style_id=13]
+D86 = 'TAYAMAAN' [style_id=13]
+E86 = '/' [style_id=14]
+F86 = datetime.datetime(2025, 2, 1, 0, 0) [style_id=15]
+G86 = '2 PERSON' [style_id=16]
+H86 = 'HOOK AND LINE' [style_id=17]
+I86 = '3 DAYS' [style_id=16]
+L86 = 'SKIP JACK' [style_id=16]
+M86 = 200 [style_id=16]
+N86 = 75 [style_id=16]
+O86 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 87
+L87 = 'YF' [style_id=16]
+M87 = 200 [style_id=16]
+N87 = 75 [style_id=16]
+
+EXCEL ROW 88
+A88 = 72 [style_id=11]
+B88 = 'JESSIE JAMES BARNIDO' [style_id=12]
+C88 = 'TAYAMAAN' [style_id=13]
+D88 = 'TAYAMAAN' [style_id=13]
+E88 = '/' [style_id=14]
+F88 = datetime.datetime(2025, 2, 1, 0, 0) [style_id=15]
+G88 = '4 PERSON' [style_id=16]
+H88 = 'HOOK AND LINE' [style_id=17]
+I88 = '7 DAYS' [style_id=16]
+J88 = 'YFT' [style_id=50]
+K88 = 400 [style_id=16]
+N88 = 150 [style_id=16]
+O88 = 'PARAŇAQUE' [style_id=12]
+
+EXCEL ROW 89
+A89 = 73 [style_id=11]
+B89 = 'MARRY JANE FALQUEZA' [style_id=12]
+C89 = 'WAWA' [style_id=13]
+D89 = 'WAWA' [style_id=13]
+E89 = '/' [style_id=14]
+F89 = datetime.datetime(2025, 2, 1, 0, 0) [style_id=15]
+G89 = '2 PERSON' [style_id=16]
+H89 = 'HOOK AND LINE' [style_id=17]
+I89 = '3 DAYS' [style_id=16]
+L89 = 'SKIP JACK' [style_id=16]
+M89 = 800 [style_id=16]
+N89 = 300 [style_id=16]
+O89 = 'PUERTO' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 125
+====================================================================================================
+
+EXCEL ROW 123
+A123 = 107 [style_id=11]
+B123 = 'JADE DIMAILIG' [style_id=12]
+E123 = '/' [style_id=14]
+F123 = datetime.datetime(2025, 10, 1, 0, 0) [style_id=15]
+G123 = '2 PERSON' [style_id=16]
+H123 = 'HOOK AND LINE' [style_id=17]
+I123 = '3 DAYS' [style_id=16]
+L123 = 'SKIP JACK' [style_id=16]
+M123 = 400 [style_id=16]
+N123 = 150 [style_id=16]
+O123 = 'ROXAS, ORIENTAL' [style_id=12]
+
+EXCEL ROW 124
+A124 = 108 [style_id=11]
+B124 = 'LILYBETH ALASTRE' [style_id=12]
+C124 = 'TAYAMAAN' [style_id=13]
+D124 = 'TAYAMAAN' [style_id=13]
+E124 = '/' [style_id=14]
+F124 = datetime.datetime(2025, 10, 1, 0, 0) [style_id=15]
+G124 = '2 PERSON' [style_id=16]
+H124 = 'HOOK AND LINE' [style_id=17]
+I124 = '3 DAYS' [style_id=16]
+L124 = 'SKIP JACK' [style_id=16]
+M124 = 800 [style_id=16]
+N124 = 300 [style_id=16]
+O124 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 125
+L125 = 'YF' [style_id=16]
+M125 = 400 [style_id=16]
+N125 = 150 [style_id=16]
+
+EXCEL ROW 126
+A126 = 109 [style_id=11]
+B126 = 'ARSENIA BICO' [style_id=12]
+C126 = 'BRGY. 7' [style_id=13]
+D126 = 'BRGY. 7' [style_id=13]
+E126 = '/' [style_id=14]
+F126 = datetime.datetime(2025, 10, 1, 0, 0) [style_id=15]
+G126 = '2 PERSON' [style_id=16]
+H126 = 'HOOK AND LINE' [style_id=17]
+I126 = '3 DAYS' [style_id=16]
+L126 = 'SKIP JACK' [style_id=16]
+M126 = 1000 [style_id=16]
+N126 = 375 [style_id=16]
+O126 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 127
+A127 = 110 [style_id=11]
+B127 = 'A & E FISH TRADING' [style_id=12]
+C127 = 'BRGY. 7' [style_id=13]
+D127 = 'BRGY. 7' [style_id=13]
+E127 = '/' [style_id=14]
+F127 = datetime.datetime(2025, 11, 1, 0, 0) [style_id=15]
+G127 = '4 PERSON' [style_id=16]
+H127 = 'HOOK AND LINE' [style_id=17]
+I127 = '7 DAYS' [style_id=16]
+J127 = 'YFT' [style_id=50]
+K127 = 765 [style_id=16]
+N127 = 425 [style_id=16]
+O127 = 'BATANGAS' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 131
+====================================================================================================
+
+EXCEL ROW 129
+A129 = 112 [style_id=11]
+B129 = 'MABETH MAGO' [style_id=12]
+C129 = 'BRGY. 2' [style_id=13]
+D129 = 'BRGY. 2' [style_id=13]
+E129 = '/' [style_id=14]
+F129 = datetime.datetime(2025, 11, 1, 0, 0) [style_id=15]
+G129 = '2 PERSON' [style_id=16]
+H129 = 'HOOK AND LINE' [style_id=17]
+I129 = '3 DAYS' [style_id=16]
+L129 = 'SKIP JACK' [style_id=16]
+M129 = 400 [style_id=16]
+N129 = 150 [style_id=16]
+O129 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 130
+A130 = 113 [style_id=11]
+B130 = 'AVELINO FULGENCIO, JR.' [style_id=12]
+C130 = 'TAYAMAAN' [style_id=13]
+D130 = 'TAYAMAAN' [style_id=13]
+E130 = '/' [style_id=14]
+F130 = datetime.datetime(2025, 12, 1, 0, 0) [style_id=15]
+G130 = '2 PERSON' [style_id=16]
+H130 = 'HOOK AND LINE' [style_id=17]
+I130 = '3 DAYS' [style_id=16]
+L130 = 'SKIP JACK' [style_id=16]
+M130 = 800 [style_id=16]
+N130 = 300 [style_id=16]
+O130 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 131
+L131 = 'YF' [style_id=16]
+M131 = 800 [style_id=16]
+N131 = 300 [style_id=16]
+
+EXCEL ROW 132
+A132 = 114 [style_id=11]
+B132 = 'MARK DE JESUS' [style_id=12]
+C132 = 'BRGY. 9' [style_id=13]
+D132 = 'BRGY. 9' [style_id=13]
+E132 = '/' [style_id=14]
+F132 = datetime.datetime(2025, 12, 1, 0, 0) [style_id=15]
+G132 = '2 PERSON' [style_id=16]
+H132 = 'HOOK AND LINE' [style_id=17]
+I132 = '3 DAYS' [style_id=16]
+L132 = 'SKIP JACK' [style_id=16]
+M132 = 1200 [style_id=16]
+N132 = 450 [style_id=16]
+O132 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 133
+A133 = 115 [style_id=11]
+B133 = 'MARRY JANE FALQUEZA' [style_id=12]
+C133 = 'WAWA' [style_id=13]
+D133 = 'WAWA' [style_id=13]
+E133 = '/' [style_id=14]
+F133 = datetime.datetime(2025, 12, 1, 0, 0) [style_id=15]
+G133 = '2 PERSON' [style_id=16]
+H133 = 'HOOK AND LINE' [style_id=17]
+I133 = '3 DAYS' [style_id=16]
+L133 = 'SKIP JACK' [style_id=16]
+M133 = 320 [style_id=16]
+N133 = 120 [style_id=16]
+O133 = 'PUERTO' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 142
+====================================================================================================
+
+EXCEL ROW 140
+A140 = 122 [style_id=11]
+B140 = 'A & E FISH TRADING' [style_id=12]
+C140 = 'BRGY. 7' [style_id=13]
+D140 = 'BRGY. 7' [style_id=13]
+E140 = '/' [style_id=14]
+F140 = '01/13/2025' [style_id=15]
+G140 = '4 PERSON' [style_id=16]
+H140 = 'HOOK AND LINE' [style_id=17]
+I140 = '7 DAYS' [style_id=16]
+J140 = 'YFT' [style_id=50]
+K140 = 225 [style_id=16]
+N140 = 125 [style_id=16]
+O140 = 'BATANGAS' [style_id=12]
+
+EXCEL ROW 141
+A141 = 123 [style_id=11]
+B141 = 'ENRIQUEZ  CUSTODIO FISH TRADING' [style_id=66]
+C141 = 'BRGY. 9' [style_id=13]
+D141 = 'BRGY. 9' [style_id=13]
+E141 = '/' [style_id=14]
+F141 = '01/13/2025' [style_id=15]
+G141 = '2 PERSON' [style_id=16]
+H141 = 'HOOK AND LINE' [style_id=17]
+I141 = '3 DAYS' [style_id=16]
+L141 = 'SKIP JACK' [style_id=16]
+M141 = 800 [style_id=16]
+N141 = 300 [style_id=16]
+O141 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 142
+L142 = 'ROUNDSCAD' [style_id=16]
+M142 = 800 [style_id=16]
+N142 = 300 [style_id=16]
+
+EXCEL ROW 143
+A143 = 124 [style_id=11]
+B143 = 'ENRIQUEZ  CUSTODIO FISH TRADING' [style_id=66]
+C143 = 'BRGY. 9' [style_id=13]
+D143 = 'BRGY. 9' [style_id=13]
+E143 = '/' [style_id=14]
+F143 = '01/13/2025' [style_id=15]
+G143 = '2 PERSON' [style_id=16]
+H143 = 'HOOK AND LINE' [style_id=17]
+I143 = '3 DAYS' [style_id=16]
+L143 = 'SKIP JACK' [style_id=16]
+M143 = 1200 [style_id=16]
+N143 = 450 [style_id=16]
+O143 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 144
+A144 = 125 [style_id=11]
+B144 = 'CALOG BAAG' [style_id=12]
+C144 = 'BRGY. 7' [style_id=13]
+D144 = 'BRGY. 7' [style_id=13]
+E144 = '/' [style_id=14]
+F144 = '01/13/2025' [style_id=15]
+G144 = '2 PERSON' [style_id=16]
+H144 = 'HOOK AND LINE' [style_id=17]
+I144 = '3 DAYS' [style_id=16]
+L144 = 'KATSAWANG' [style_id=16]
+M144 = 1200 [style_id=16]
+N144 = 450 [style_id=16]
+O144 = 'BATANGAS-CAVITE' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 171
+====================================================================================================
+
+EXCEL ROW 169
+A169 = 150 [style_id=11]
+B169 = 'A & E FISH TRADING' [style_id=12]
+C169 = 'BRGY. 7' [style_id=13]
+D169 = 'BRGY. 7' [style_id=13]
+E169 = '/' [style_id=14]
+F169 = '01/22/2025' [style_id=15]
+G169 = '4 PERSON' [style_id=16]
+H169 = 'HOOK AND LINE' [style_id=17]
+I169 = '7 DAYS' [style_id=16]
+J169 = 'YFT' [style_id=50]
+K169 = 135 [style_id=16]
+N169 = 75 [style_id=16]
+O169 = 'BATANGAS' [style_id=12]
+
+EXCEL ROW 170
+A170 = 151 [style_id=11]
+B170 = 'JING JING MANINGAT' [style_id=12]
+C170 = 'BRGY. 7' [style_id=13]
+D170 = 'BRGY. 7' [style_id=13]
+E170 = '/' [style_id=14]
+F170 = '01/22/2025' [style_id=15]
+G170 = '2 PERSON' [style_id=16]
+H170 = 'HOOK AND LINE' [style_id=17]
+I170 = '3 DAYS' [style_id=16]
+L170 = 'SKIP JACK' [style_id=16]
+M170 = 800 [style_id=16]
+N170 = 300 [style_id=16]
+O170 = 'ROXAS, ORIENTAL' [style_id=12]
+
+EXCEL ROW 171
+L171 = 'YF' [style_id=16]
+M171 = 400 [style_id=16]
+N171 = 150 [style_id=16]
+
+EXCEL ROW 172
+A172 = 152 [style_id=11]
+B172 = 'MARRY JANE FALQUEZA' [style_id=12]
+C172 = 'WAWA' [style_id=13]
+D172 = 'WAWA' [style_id=13]
+E172 = '/' [style_id=14]
+F172 = '01/22/2025' [style_id=15]
+G172 = '2 PERSON' [style_id=16]
+H172 = 'HOOK AND LINE' [style_id=17]
+I172 = '3 DAYS' [style_id=16]
+L172 = 'SKIP JACK' [style_id=16]
+M172 = 800 [style_id=16]
+N172 = 300 [style_id=16]
+O172 = 'ROXAS, ORIENTAL' [style_id=12]
+
+EXCEL ROW 173
+A173 = 153 [style_id=11]
+B173 = 'RONALD PIOL' [style_id=12]
+C173 = 'BRGY. 7' [style_id=13]
+D173 = 'BRGY. 7' [style_id=13]
+E173 = '/' [style_id=14]
+F173 = '01/23/2025' [style_id=15]
+G173 = '4 PERSON' [style_id=16]
+H173 = 'HOOK AND LINE' [style_id=17]
+I173 = '7 DAYS' [style_id=16]
+J173 = 'YFT' [style_id=50]
+K173 = 630 [style_id=16]
+N173 = 350 [style_id=16]
+O173 = 'PARAŇAQUE' [style_id=12]
+
+====================================================================================================
+TARGET EXCEL ROW: 190
+====================================================================================================
+
+EXCEL ROW 188
+A188 = 168 [style_id=11]
+B188 = 'JAY-AR DELOS SANTOS' [style_id=12]
+C188 = 'BRGY. 7' [style_id=13]
+D188 = 'BRGY. 7' [style_id=13]
+E188 = '/' [style_id=14]
+F188 = '01/25/2025' [style_id=15]
+G188 = '2 PERSON' [style_id=16]
+H188 = 'HOOK AND LINE' [style_id=17]
+I188 = '3 DAYS' [style_id=16]
+L188 = 'SKIP JACK' [style_id=16]
+M188 = 310 [style_id=16]
+N188 = 120 [style_id=16]
+O188 = 'SABLAYAN' [style_id=12]
+
+EXCEL ROW 189
+A189 = 169 [style_id=11]
+B189 = 'GESELLE NAMBAYAN' [style_id=12]
+C189 = 'WAWA' [style_id=13]
+D189 = 'WAWA' [style_id=13]
+E189 = '/' [style_id=14]
+F189 = '01/25/2025' [style_id=15]
+G189 = '2 PERSON' [style_id=16]
+H189 = 'HOOK AND LINE' [style_id=17]
+I189 = '3 DAYS' [style_id=16]
+L189 = 'ROUNDSCAD' [style_id=16]
+M189 = 800 [style_id=16]
+N189 = 300 [style_id=16]
+O189 = 'PUERTO' [style_id=12]
+
+EXCEL ROW 190
+L190 = 'YF' [style_id=16]
+M190 = 400 [style_id=16]
+N190 = 150 [style_id=16]
+
+EXCEL ROW 191
+A191 = 170 [style_id=11]
+B191 = 'EVELYN PESIGAN' [style_id=12]
+C191 = 'BRGY. 7' [style_id=13]
+D191 = 'BRGY. 7' [style_id=13]
+E191 = '/' [style_id=14]
+F191 = '01/25/2025' [style_id=15]
+G191 = '2 PERSON' [style_id=16]
+H191 = 'HOOK AND LINE' [style_id=17]
+I191 = '3 DAYS' [style_id=16]
+L191 = 'SKIP JACK' [style_id=16]
+M191 = 1000 [style_id=16]
+N191 = 375 [style_id=16]
+O191 = 'BATANGAS-CAVITE' [style_id=12]
+
+EXCEL ROW 192
+A192 = 171 [style_id=11]
+B192 = 'A & E FISH TRADING' [style_id=12]
+C192 = 'BRGY. 7' [style_id=13]
+D192 = 'BRGY. 7' [style_id=13]
+E192 = '/' [style_id=14]
+F192 = '01/25/2025' [style_id=15]
+G192 = '4 PERSON' [style_id=16]
+H192 = 'HOOK AND LINE' [style_id=17]
+I192 = '7 DAYS' [style_id=16]
+J192 = 'YFT' [style_id=50]
+K192 = 250 [style_id=16]
+N192 = 125 [style_id=16]
+O192 = 'BATANGAS' [style_id=12]

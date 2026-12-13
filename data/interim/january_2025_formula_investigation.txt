@@ -1,0 +1,62 @@
+
+JANUARY 2025 WORKSHEET INVESTIGATION
+===================================
+
+Source workbook:
+2025 MUNICIPAL FISHERIES.xlsx
+
+Worksheets investigated:
+1. JANUARY 2025
+2. JANUARY 2025 (2)
+
+FINDINGS
+--------
+
+1. Both worksheets contain similar January 2025 production records.
+
+2. JANUARY 2025 has no formulas in column P.
+
+3. JANUARY 2025 (2) contains six formulas in column P.
+
+4. The formulas reference production quantities from columns K
+   and M across multiple worksheet rows.
+
+5. All six formula calculations matched their cached workbook
+   results.
+
+6. No overlapping referenced cells were found among the six
+   formulas.
+
+7. Five formulas show consistent barangay grouping:
+   Wawa, Barangay 7, Barangay 9, Tayamaan, and Barangay 2.
+
+8. The barangay grouping for P51 remains unresolved.
+
+FORMULA RESULTS
+---------------
+
+P7  = 11,720
+P8  = 59,255
+P10 = 24,205
+P12 = 19,935
+P26 = 2,180
+P51 = 1,200
+
+Combined calculated subtotal = 118,495
+
+DATA HANDLING DECISION
+----------------------
+
+- Preserve both original worksheets.
+- Do not merge or delete either worksheet yet.
+- Do not treat formula results as individual catch records.
+- Preserve continuation rows containing production values.
+- Retain formula results as reconciliation references.
+- Investigate the relationship between the two worksheets
+  before selecting the source for the cleaned dataset.
+
+STATUS
+------
+
+Formula investigation completed.
+Duplicate worksheet status not yet established.
