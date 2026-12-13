@@ -1,0 +1,36 @@
+JANUARY 2025 DATA QUALITY AUDIT
+=======================================================
+
+Fishing trips: 175
+Catch items: 191
+Total flagged issues: 183
+
+DATE SUMMARY
+-------------------------------------------------------
+valid_date_count: 62
+invalid_date_count: 113
+earliest_shipment_date: 2024-09-12 00:00:00
+latest_shipment_date: 2025-12-01 00:00:00
+january_2025_count: 2
+
+ISSUES BY CATEGORY
+-------------------------------------------------------
+issue
+INVALID_OR_UNRECOGNIZED_DATE                  113
+OUTSIDE_JANUARY_2025                           60
+MISSING_METADATA                                7
+COMBINED_FEE_VALUE_REQUIRES_INTERPRETATION      2
+MISSING_FEE_VALUE                               1
+
+SPECIES FREQUENCY
+-------------------------------------------------------
+species_group species_name_raw  catch_item_count  total_production_kg
+OTHER_SPECIES        SKIP JACK                83                57010
+OTHER_SPECIES               YF                19                11000
+OTHER_SPECIES           DURADO                 8                 2730
+OTHER_SPECIES        ROUNDSCAD                 7                 5600
+OTHER_SPECIES           BONITO                 1                 1000
+OTHER_SPECIES           DORADO                 1                  225
+OTHER_SPECIES        KATSAWANG                 1                 1200
+OTHER_SPECIES       ROUND SCAD                 1                  800
+         TUNA              YFT                70                38930
